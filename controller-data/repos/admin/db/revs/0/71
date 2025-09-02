@@ -1,0 +1,93 @@
+PLAIN
+K 11
+targetHosts
+V 0
+
+K 9
+validated
+V 5
+false
+END
+ENDREP
+id: 2-53.0.r71/63
+type: file
+pred: 2-53.0.r70/118
+count: 14
+text: 70 0 33 4141 8b35557f00d121a2644b2332cb8c547e e958c83461061a0254b36a090fffda9ea3315e15 70-1y/_3
+props: 71 0 50 50 9451ec6176239ace09c05a5d0190e9e9
+cpath: /script/admin/kafka_producer_test.groovy
+copyroot: 0 /
+
+PLAIN
+K 16
+http_test.groovy
+V 18
+file 2-48.0.r52/59
+K 26
+kafka_producer_test.groovy
+V 18
+file 2-53.0.r71/63
+K 3
+lib
+V 22
+dir 2-62.0.r65/2268725
+END
+ENDREP
+id: 1-47.0.r71/494
+type: dir
+pred: 1-47.0.r70/552
+count: 24
+text: 71 339 142 142 8abf89755e8d07b9a0caeff3373a2cc4
+cpath: /script/admin
+copyroot: 0 /
+
+PLAIN
+K 5
+admin
+V 18
+dir 1-47.0.r71/494
+END
+ENDREP
+id: 0-46.0.r71/695
+type: dir
+pred: 0-46.0.r70/754
+count: 25
+text: 71 644 38 38 f8e54c7dc3c926c98ba26e91108fe8f0
+cpath: /script
+copyroot: 0 /
+
+PLAIN
+K 14
+.gitconfig.yml
+V 17
+file 0-1.0.r1/346
+K 26
+kafka_producer_load.groovy
+V 18
+file 0-36.0.r38/63
+K 15
+kafka_v2.groovy
+V 19
+file 0-39.0.r45/517
+K 3
+lib
+V 18
+dir 0-11.0.r13/265
+K 6
+script
+V 18
+dir 0-46.0.r71/695
+END
+ENDREP
+id: 0.0.r71/1066
+type: dir
+pred: 0.0.r70/1126
+count: 71
+text: 71 837 216 216 dbcf69d7ef7f44c19068f4e4e796f2f5
+cpath: /
+copyroot: 0 /
+
+2-53.0.t70-1y modify-file true true /script/admin/kafka_producer_test.groovy
+
+
+1066 1200

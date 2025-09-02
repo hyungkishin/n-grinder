@@ -1,0 +1,41 @@
+id: 0-46.0.r46/0
+type: dir
+count: 0
+cpath: /script
+copyroot: 0 /
+
+PLAIN
+K 14
+.gitconfig.yml
+V 17
+file 0-1.0.r1/346
+K 26
+kafka_producer_load.groovy
+V 18
+file 0-36.0.r38/63
+K 15
+kafka_v2.groovy
+V 19
+file 0-39.0.r45/517
+K 3
+lib
+V 18
+dir 0-11.0.r13/265
+K 6
+script
+V 16
+dir 0-46.0.r46/0
+END
+ENDREP
+id: 0.0.r46/293
+type: dir
+pred: 0.0.r45/966
+count: 46
+text: 46 66 214 214 e8e6391573b50f8d20800e1f8b71fdd9
+cpath: /
+copyroot: 0 /
+
+_0.0.t45-19 add-dir false false /script
+
+
+293 424

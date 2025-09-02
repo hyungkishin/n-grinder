@@ -1,0 +1,37 @@
+id: 0-11.0.r11/0
+type: dir
+count: 0
+cpath: /lib
+copyroot: 0 /
+
+PLAIN
+K 14
+.gitconfig.yml
+V 17
+file 0-1.0.r1/346
+K 23
+kafka-clients-3.5.1.jar
+V 21
+file 0-9.0.r9/4838981
+K 3
+lib
+V 16
+dir 0-11.0.r11/0
+K 15
+producer.groovy
+V 18
+file 0-2.0.r10/765
+END
+ENDREP
+id: 0.0.r11/254
+type: dir
+pred: 0.0.r10/1176
+count: 11
+text: 11 63 178 178 9c8236e47d8777d480e83e0aabbef431
+cpath: /
+copyroot: 0 /
+
+_0.0.t10-a add-dir false false /lib
+
+
+254 386

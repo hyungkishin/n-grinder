@@ -1,0 +1,46 @@
+PLAIN
+K 11
+targetHosts
+V 0
+
+K 9
+validated
+V 1
+0
+END
+ENDREP
+id: 0-33.0.r33/59
+type: file
+count: 0
+text: 2 0 822 2104 0e380ef5ba8d75b6f29a9463a634e499 3a08bc925e4254b357f84e3ee65ab338d1d1496a 32-w/_2
+props: 33 0 46 46 536bcf2a8ad0af566c24c817dde35b51
+cpath: /kafka_producer_load.groovy
+copyroot: 0 /
+
+PLAIN
+K 14
+.gitconfig.yml
+V 17
+file 0-1.0.r1/346
+K 26
+kafka_producer_load.groovy
+V 18
+file 0-33.0.r33/59
+K 3
+lib
+V 18
+dir 0-11.0.r13/265
+END
+ENDREP
+id: 0.0.r33/447
+type: dir
+pred: 0.0.r32/92
+count: 33
+text: 33 299 135 135 7508a8bb2bf76ed99942821baf3313b5
+cpath: /
+copyroot: 0 /
+
+_0.0.t32-w add-file true true /kafka_producer_load.groovy
+
+
+447 578

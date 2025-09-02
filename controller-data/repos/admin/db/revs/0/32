@@ -1,0 +1,23 @@
+PLAIN
+K 14
+.gitconfig.yml
+V 17
+file 0-1.0.r1/346
+K 3
+lib
+V 18
+dir 0-11.0.r13/265
+END
+ENDREP
+id: 0.0.r32/92
+type: dir
+pred: 0.0.r31/1507
+count: 32
+text: 32 0 79 79 17959921f165260caecd2a513f10723c
+cpath: /
+copyroot: 0 /
+
+0-30.0.r31/1090 delete-file false false /kafka_producer_load.groovy
+
+
+92 220

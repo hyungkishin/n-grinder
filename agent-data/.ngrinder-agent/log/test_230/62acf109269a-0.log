@@ -1,0 +1,1095 @@
+2025-09-02 15:02:30,725 DEBUG Message sent topic=transfer.events.v1, key=k-8217
+2025-09-02 15:02:30,747 DEBUG Message sent topic=transfer.events.v1, key=k-21903
+2025-09-02 15:02:30,737 DEBUG Message sent topic=transfer.events.v1, key=k-86294
+2025-09-02 15:02:30,768 DEBUG Message sent topic=transfer.events.v1, key=k-83030
+2025-09-02 15:02:30,784 DEBUG Message sent topic=transfer.events.v1, key=k-27925
+2025-09-02 15:02:30,784 DEBUG Message sent topic=transfer.events.v1, key=k-28131
+2025-09-02 15:02:30,785 DEBUG Message sent topic=transfer.events.v1, key=k-42917
+2025-09-02 15:02:30,768 DEBUG Message sent topic=transfer.events.v1, key=k-2285
+2025-09-02 15:02:30,768 DEBUG Message sent topic=transfer.events.v1, key=k-97767
+2025-09-02 15:02:30,767 DEBUG Message sent topic=transfer.events.v1, key=k-49450
+2025-09-02 15:02:30,767 DEBUG Message sent topic=transfer.events.v1, key=k-66290
+2025-09-02 15:02:30,790 DEBUG Message sent topic=transfer.events.v1, key=k-49764
+2025-09-02 15:02:30,767 DEBUG Message sent topic=transfer.events.v1, key=k-2845
+2025-09-02 15:02:30,767 DEBUG Message sent topic=transfer.events.v1, key=k-63476
+2025-09-02 15:02:30,767 DEBUG Message sent topic=transfer.events.v1, key=k-90169
+2025-09-02 15:02:30,767 DEBUG Message sent topic=transfer.events.v1, key=k-57188
+2025-09-02 15:02:30,767 DEBUG Message sent topic=transfer.events.v1, key=k-52916
+2025-09-02 15:02:30,801 DEBUG Message sent topic=transfer.events.v1, key=k-39874
+2025-09-02 15:02:30,767 DEBUG Message sent topic=transfer.events.v1, key=k-73853
+2025-09-02 15:02:30,767 DEBUG Message sent topic=transfer.events.v1, key=k-38290
+2025-09-02 15:02:30,767 DEBUG Message sent topic=transfer.events.v1, key=k-5742
+2025-09-02 15:02:30,766 DEBUG Message sent topic=transfer.events.v1, key=k-70811
+2025-09-02 15:02:30,750 DEBUG Message sent topic=transfer.events.v1, key=k-97574
+2025-09-02 15:02:30,749 DEBUG Message sent topic=transfer.events.v1, key=k-14415
+2025-09-02 15:02:30,748 DEBUG Message sent topic=transfer.events.v1, key=k-99496
+2025-09-02 15:02:30,748 DEBUG Message sent topic=transfer.events.v1, key=k-91094
+2025-09-02 15:02:30,748 DEBUG Message sent topic=transfer.events.v1, key=k-54662
+2025-09-02 15:02:30,747 DEBUG Message sent topic=transfer.events.v1, key=k-80115
+2025-09-02 15:02:30,745 DEBUG Message sent topic=transfer.events.v1, key=k-8430
+2025-09-02 15:02:30,745 DEBUG Message sent topic=transfer.events.v1, key=k-68075
+2025-09-02 15:02:30,740 DEBUG Message sent topic=transfer.events.v1, key=k-2684
+2025-09-02 15:02:30,741 DEBUG Message sent topic=transfer.events.v1, key=k-42706
+2025-09-02 15:02:30,743 DEBUG Message sent topic=transfer.events.v1, key=k-56830
+2025-09-02 15:02:30,738 DEBUG Message sent topic=transfer.events.v1, key=k-54376
+2025-09-02 15:02:30,742 DEBUG Message sent topic=transfer.events.v1, key=k-72035
+2025-09-02 15:02:30,742 DEBUG Message sent topic=transfer.events.v1, key=k-89925
+2025-09-02 15:02:30,737 DEBUG Message sent topic=transfer.events.v1, key=k-24086
+2025-09-02 15:02:30,812 DEBUG Message sent topic=transfer.events.v1, key=k-52153
+2025-09-02 15:02:30,813 DEBUG Message sent topic=transfer.events.v1, key=k-87013
+2025-09-02 15:02:30,814 DEBUG Message sent topic=transfer.events.v1, key=k-79678
+2025-09-02 15:02:30,736 DEBUG Message sent topic=transfer.events.v1, key=k-23906
+2025-09-02 15:02:30,735 DEBUG Message sent topic=transfer.events.v1, key=k-78082
+2025-09-02 15:02:30,734 DEBUG Message sent topic=transfer.events.v1, key=k-35073
+2025-09-02 15:02:30,733 DEBUG Message sent topic=transfer.events.v1, key=k-91465
+2025-09-02 15:02:30,738 DEBUG Message sent topic=transfer.events.v1, key=k-21052
+2025-09-02 15:02:30,740 DEBUG Message sent topic=transfer.events.v1, key=k-59036
+2025-09-02 15:02:30,731 DEBUG Message sent topic=transfer.events.v1, key=k-61520
+2025-09-02 15:02:30,731 DEBUG Message sent topic=transfer.events.v1, key=k-61094
+2025-09-02 15:02:30,730 DEBUG Message sent topic=transfer.events.v1, key=k-39401
+2025-09-02 15:02:30,730 DEBUG Message sent topic=transfer.events.v1, key=k-42003
+2025-09-02 15:02:30,730 DEBUG Message sent topic=transfer.events.v1, key=k-50373
+2025-09-02 15:02:30,730 DEBUG Message sent topic=transfer.events.v1, key=k-14497
+2025-09-02 15:02:30,730 DEBUG Message sent topic=transfer.events.v1, key=k-99547
+2025-09-02 15:02:30,729 DEBUG Message sent topic=transfer.events.v1, key=k-42260
+2025-09-02 15:02:30,822 DEBUG Message sent topic=transfer.events.v1, key=k-19886
+2025-09-02 15:02:30,726 DEBUG Message sent topic=transfer.events.v1, key=k-30970
+2025-09-02 15:02:30,726 DEBUG Message sent topic=transfer.events.v1, key=k-7442
+2025-09-02 15:02:30,744 DEBUG Message sent topic=transfer.events.v1, key=k-19811
+2025-09-02 15:02:30,740 DEBUG Message sent topic=transfer.events.v1, key=k-50647
+2025-09-02 15:02:30,784 DEBUG Message sent topic=transfer.events.v1, key=k-10490
+2025-09-02 15:02:30,784 DEBUG Message sent topic=transfer.events.v1, key=k-67948
+2025-09-02 15:02:30,784 DEBUG Message sent topic=transfer.events.v1, key=k-57866
+2025-09-02 15:02:30,828 DEBUG Message sent topic=transfer.events.v1, key=k-54353
+2025-09-02 15:02:30,786 DEBUG Message sent topic=transfer.events.v1, key=k-29752
+2025-09-02 15:02:30,787 DEBUG Message sent topic=transfer.events.v1, key=k-35257
+2025-09-02 15:02:30,789 DEBUG Message sent topic=transfer.events.v1, key=k-96074
+2025-09-02 15:02:30,790 DEBUG Message sent topic=transfer.events.v1, key=k-83369
+2025-09-02 15:02:30,832 DEBUG Message sent topic=transfer.events.v1, key=k-40456
+2025-09-02 15:02:30,832 DEBUG Message sent topic=transfer.events.v1, key=k-94408
+2025-09-02 15:02:30,835 DEBUG Message sent topic=transfer.events.v1, key=k-26004
+2025-09-02 15:02:30,836 DEBUG Message sent topic=transfer.events.v1, key=k-98495
+2025-09-02 15:02:30,836 DEBUG Message sent topic=transfer.events.v1, key=k-16151
+2025-09-02 15:02:30,837 DEBUG Message sent topic=transfer.events.v1, key=k-85960
+2025-09-02 15:02:30,837 DEBUG Message sent topic=transfer.events.v1, key=k-44963
+2025-09-02 15:02:30,796 DEBUG Message sent topic=transfer.events.v1, key=k-40302
+2025-09-02 15:02:30,838 DEBUG Message sent topic=transfer.events.v1, key=k-84802
+2025-09-02 15:02:30,797 DEBUG Message sent topic=transfer.events.v1, key=k-68228
+2025-09-02 15:02:30,798 DEBUG Message sent topic=transfer.events.v1, key=k-77738
+2025-09-02 15:02:30,798 DEBUG Message sent topic=transfer.events.v1, key=k-13173
+2025-09-02 15:02:30,800 DEBUG Message sent topic=transfer.events.v1, key=k-58668
+2025-09-02 15:02:30,802 DEBUG Message sent topic=transfer.events.v1, key=k-79581
+2025-09-02 15:02:30,803 DEBUG Message sent topic=transfer.events.v1, key=k-47710
+2025-09-02 15:02:30,803 DEBUG Message sent topic=transfer.events.v1, key=k-1410
+2025-09-02 15:02:30,805 DEBUG Message sent topic=transfer.events.v1, key=k-61084
+2025-09-02 15:02:30,805 DEBUG Message sent topic=transfer.events.v1, key=k-97182
+2025-09-02 15:02:30,805 DEBUG Message sent topic=transfer.events.v1, key=k-505
+2025-09-02 15:02:30,809 DEBUG Message sent topic=transfer.events.v1, key=k-20786
+2025-09-02 15:02:30,809 DEBUG Message sent topic=transfer.events.v1, key=k-45002
+2025-09-02 15:02:30,810 DEBUG Message sent topic=transfer.events.v1, key=k-99803
+2025-09-02 15:02:30,810 DEBUG Message sent topic=transfer.events.v1, key=k-21778
+2025-09-02 15:02:30,810 DEBUG Message sent topic=transfer.events.v1, key=k-20556
+2025-09-02 15:02:30,810 DEBUG Message sent topic=transfer.events.v1, key=k-60038
+2025-09-02 15:02:30,810 DEBUG Message sent topic=transfer.events.v1, key=k-82225
+2025-09-02 15:02:30,810 DEBUG Message sent topic=transfer.events.v1, key=k-33989
+2025-09-02 15:02:30,810 DEBUG Message sent topic=transfer.events.v1, key=k-88029
+2025-09-02 15:02:30,810 DEBUG Message sent topic=transfer.events.v1, key=k-97793
+2025-09-02 15:02:30,812 DEBUG Message sent topic=transfer.events.v1, key=k-23869
+2025-09-02 15:02:30,812 DEBUG Message sent topic=transfer.events.v1, key=k-69270
+2025-09-02 15:02:30,813 DEBUG Message sent topic=transfer.events.v1, key=k-29762
+2025-09-02 15:02:30,814 DEBUG Message sent topic=transfer.events.v1, key=k-73545
+2025-09-02 15:02:30,815 DEBUG Message sent topic=transfer.events.v1, key=k-51184
+2025-09-02 15:02:30,816 DEBUG Message sent topic=transfer.events.v1, key=k-22618
+2025-09-02 15:02:30,817 DEBUG Message sent topic=transfer.events.v1, key=k-78251
+2025-09-02 15:02:30,818 DEBUG Message sent topic=transfer.events.v1, key=k-2540
+2025-09-02 15:02:30,819 DEBUG Message sent topic=transfer.events.v1, key=k-85072
+2025-09-02 15:02:30,819 DEBUG Message sent topic=transfer.events.v1, key=k-25758
+2025-09-02 15:02:30,820 DEBUG Message sent topic=transfer.events.v1, key=k-68804
+2025-09-02 15:02:30,820 DEBUG Message sent topic=transfer.events.v1, key=k-27275
+2025-09-02 15:02:30,821 DEBUG Message sent topic=transfer.events.v1, key=k-25996
+2025-09-02 15:02:30,821 DEBUG Message sent topic=transfer.events.v1, key=k-349
+2025-09-02 15:02:30,821 DEBUG Message sent topic=transfer.events.v1, key=k-24654
+2025-09-02 15:02:30,822 DEBUG Message sent topic=transfer.events.v1, key=k-62869
+2025-09-02 15:02:30,823 DEBUG Message sent topic=transfer.events.v1, key=k-96736
+2025-09-02 15:02:30,824 DEBUG Message sent topic=transfer.events.v1, key=k-54884
+2025-09-02 15:02:30,824 DEBUG Message sent topic=transfer.events.v1, key=k-4442
+2025-09-02 15:02:30,826 DEBUG Message sent topic=transfer.events.v1, key=k-35801
+2025-09-02 15:02:30,826 DEBUG Message sent topic=transfer.events.v1, key=k-21256
+2025-09-02 15:02:30,828 DEBUG Message sent topic=transfer.events.v1, key=k-96218
+2025-09-02 15:02:30,828 DEBUG Message sent topic=transfer.events.v1, key=k-29189
+2025-09-02 15:02:30,829 DEBUG Message sent topic=transfer.events.v1, key=k-30013
+2025-09-02 15:02:30,829 DEBUG Message sent topic=transfer.events.v1, key=k-5912
+2025-09-02 15:02:30,830 DEBUG Message sent topic=transfer.events.v1, key=k-49235
+2025-09-02 15:02:30,831 DEBUG Message sent topic=transfer.events.v1, key=k-17216
+2025-09-02 15:02:30,832 DEBUG Message sent topic=transfer.events.v1, key=k-45293
+2025-09-02 15:02:30,838 DEBUG Message sent topic=transfer.events.v1, key=k-67097
+2025-09-02 15:02:30,840 DEBUG Message sent topic=transfer.events.v1, key=k-26787
+2025-09-02 15:02:30,841 DEBUG Message sent topic=transfer.events.v1, key=k-1588
+2025-09-02 15:02:30,841 DEBUG Message sent topic=transfer.events.v1, key=k-52617
+2025-09-02 15:02:30,842 DEBUG Message sent topic=transfer.events.v1, key=k-97912
+2025-09-02 15:02:30,842 DEBUG Message sent topic=transfer.events.v1, key=k-77350
+2025-09-02 15:02:30,844 DEBUG Message sent topic=transfer.events.v1, key=k-35609
+2025-09-02 15:02:30,845 DEBUG Message sent topic=transfer.events.v1, key=k-10917
+2025-09-02 15:02:30,846 DEBUG Message sent topic=transfer.events.v1, key=k-14672
+2025-09-02 15:02:30,847 DEBUG Message sent topic=transfer.events.v1, key=k-47812
+2025-09-02 15:02:30,848 DEBUG Message sent topic=transfer.events.v1, key=k-49379
+2025-09-02 15:02:30,849 DEBUG Message sent topic=transfer.events.v1, key=k-23895
+2025-09-02 15:02:30,850 DEBUG Message sent topic=transfer.events.v1, key=k-98782
+2025-09-02 15:02:30,851 DEBUG Message sent topic=transfer.events.v1, key=k-64192
+2025-09-02 15:02:30,853 DEBUG Message sent topic=transfer.events.v1, key=k-10081
+2025-09-02 15:02:30,854 DEBUG Message sent topic=transfer.events.v1, key=k-67069
+2025-09-02 15:02:30,854 DEBUG Message sent topic=transfer.events.v1, key=k-33590
+2025-09-02 15:02:30,855 DEBUG Message sent topic=transfer.events.v1, key=k-33951
+2025-09-02 15:02:30,856 DEBUG Message sent topic=transfer.events.v1, key=k-51266
+2025-09-02 15:02:30,856 DEBUG Message sent topic=transfer.events.v1, key=k-20538
+2025-09-02 15:02:30,859 DEBUG Message sent topic=transfer.events.v1, key=k-4515
+2025-09-02 15:02:30,859 DEBUG Message sent topic=transfer.events.v1, key=k-49641
+2025-09-02 15:02:30,860 DEBUG Message sent topic=transfer.events.v1, key=k-8366
+2025-09-02 15:02:30,860 DEBUG Message sent topic=transfer.events.v1, key=k-68518
+2025-09-02 15:02:30,860 DEBUG Message sent topic=transfer.events.v1, key=k-40528
+2025-09-02 15:02:30,861 DEBUG Message sent topic=transfer.events.v1, key=k-98255
+2025-09-02 15:02:30,861 DEBUG Message sent topic=transfer.events.v1, key=k-22622
+2025-09-02 15:02:30,863 DEBUG Message sent topic=transfer.events.v1, key=k-50697
+2025-09-02 15:02:30,864 DEBUG Message sent topic=transfer.events.v1, key=k-633
+2025-09-02 15:02:30,866 DEBUG Message sent topic=transfer.events.v1, key=k-23829
+2025-09-02 15:02:30,867 DEBUG Message sent topic=transfer.events.v1, key=k-74286
+2025-09-02 15:02:30,869 DEBUG Message sent topic=transfer.events.v1, key=k-23288
+2025-09-02 15:02:30,900 DEBUG Message sent topic=transfer.events.v1, key=k-12567
+2025-09-02 15:02:30,869 DEBUG Message sent topic=transfer.events.v1, key=k-49092
+2025-09-02 15:02:30,870 DEBUG Message sent topic=transfer.events.v1, key=k-52229
+2025-09-02 15:02:30,870 DEBUG Message sent topic=transfer.events.v1, key=k-70516
+2025-09-02 15:02:30,872 DEBUG Message sent topic=transfer.events.v1, key=k-15999
+2025-09-02 15:02:30,872 DEBUG Message sent topic=transfer.events.v1, key=k-58086
+2025-09-02 15:02:30,873 DEBUG Message sent topic=transfer.events.v1, key=k-33836
+2025-09-02 15:02:30,874 DEBUG Message sent topic=transfer.events.v1, key=k-1910
+2025-09-02 15:02:30,875 DEBUG Message sent topic=transfer.events.v1, key=k-15537
+2025-09-02 15:02:30,876 DEBUG Message sent topic=transfer.events.v1, key=k-42952
+2025-09-02 15:02:30,876 DEBUG Message sent topic=transfer.events.v1, key=k-96100
+2025-09-02 15:02:30,876 DEBUG Message sent topic=transfer.events.v1, key=k-68243
+2025-09-02 15:02:30,878 DEBUG Message sent topic=transfer.events.v1, key=k-96575
+2025-09-02 15:02:30,878 DEBUG Message sent topic=transfer.events.v1, key=k-50751
+2025-09-02 15:02:30,878 DEBUG Message sent topic=transfer.events.v1, key=k-44314
+2025-09-02 15:02:30,879 DEBUG Message sent topic=transfer.events.v1, key=k-3973
+2025-09-02 15:02:30,879 DEBUG Message sent topic=transfer.events.v1, key=k-42872
+2025-09-02 15:02:30,880 DEBUG Message sent topic=transfer.events.v1, key=k-74191
+2025-09-02 15:02:30,881 DEBUG Message sent topic=transfer.events.v1, key=k-35937
+2025-09-02 15:02:30,881 DEBUG Message sent topic=transfer.events.v1, key=k-54751
+2025-09-02 15:02:30,882 DEBUG Message sent topic=transfer.events.v1, key=k-74954
+2025-09-02 15:02:30,882 DEBUG Message sent topic=transfer.events.v1, key=k-71660
+2025-09-02 15:02:30,883 DEBUG Message sent topic=transfer.events.v1, key=k-37996
+2025-09-02 15:02:30,884 DEBUG Message sent topic=transfer.events.v1, key=k-65280
+2025-09-02 15:02:30,885 DEBUG Message sent topic=transfer.events.v1, key=k-63827
+2025-09-02 15:02:30,886 DEBUG Message sent topic=transfer.events.v1, key=k-74021
+2025-09-02 15:02:30,887 DEBUG Message sent topic=transfer.events.v1, key=k-34043
+2025-09-02 15:02:30,887 DEBUG Message sent topic=transfer.events.v1, key=k-50404
+2025-09-02 15:02:30,888 DEBUG Message sent topic=transfer.events.v1, key=k-44313
+2025-09-02 15:02:30,888 DEBUG Message sent topic=transfer.events.v1, key=k-72945
+2025-09-02 15:02:30,889 DEBUG Message sent topic=transfer.events.v1, key=k-86748
+2025-09-02 15:02:30,890 DEBUG Message sent topic=transfer.events.v1, key=k-10447
+2025-09-02 15:02:30,890 DEBUG Message sent topic=transfer.events.v1, key=k-49646
+2025-09-02 15:02:30,892 DEBUG Message sent topic=transfer.events.v1, key=k-15282
+2025-09-02 15:02:30,892 DEBUG Message sent topic=transfer.events.v1, key=k-95073
+2025-09-02 15:02:30,892 DEBUG Message sent topic=transfer.events.v1, key=k-76243
+2025-09-02 15:02:30,893 DEBUG Message sent topic=transfer.events.v1, key=k-94612
+2025-09-02 15:02:30,893 DEBUG Message sent topic=transfer.events.v1, key=k-18788
+2025-09-02 15:02:30,894 DEBUG Message sent topic=transfer.events.v1, key=k-50730
+2025-09-02 15:02:30,894 DEBUG Message sent topic=transfer.events.v1, key=k-35004
+2025-09-02 15:02:30,896 DEBUG Message sent topic=transfer.events.v1, key=k-57539
+2025-09-02 15:02:30,899 DEBUG Message sent topic=transfer.events.v1, key=k-86500
+2025-09-02 15:02:30,900 DEBUG Message sent topic=transfer.events.v1, key=k-74848
+2025-09-02 15:02:30,900 DEBUG Message sent topic=transfer.events.v1, key=k-27821
+2025-09-02 15:02:30,900 DEBUG Message sent topic=transfer.events.v1, key=k-82495
+2025-09-02 15:02:30,900 DEBUG Message sent topic=transfer.events.v1, key=k-88518
+2025-09-02 15:02:30,900 DEBUG Message sent topic=transfer.events.v1, key=k-15610
+2025-09-02 15:02:30,933 DEBUG Message sent topic=transfer.events.v1, key=k-91129
+2025-09-02 15:02:30,934 DEBUG Message sent topic=transfer.events.v1, key=k-75680
+2025-09-02 15:02:30,900 DEBUG Message sent topic=transfer.events.v1, key=k-53869
+2025-09-02 15:02:30,900 DEBUG Message sent topic=transfer.events.v1, key=k-55485
+2025-09-02 15:02:30,901 DEBUG Message sent topic=transfer.events.v1, key=k-64287
+2025-09-02 15:02:30,901 DEBUG Message sent topic=transfer.events.v1, key=k-75233
+2025-09-02 15:02:30,901 DEBUG Message sent topic=transfer.events.v1, key=k-86857
+2025-09-02 15:02:30,903 DEBUG Message sent topic=transfer.events.v1, key=k-14691
+2025-09-02 15:02:30,904 DEBUG Message sent topic=transfer.events.v1, key=k-79138
+2025-09-02 15:02:30,905 DEBUG Message sent topic=transfer.events.v1, key=k-7579
+2025-09-02 15:02:30,906 DEBUG Message sent topic=transfer.events.v1, key=k-57101
+2025-09-02 15:02:30,907 DEBUG Message sent topic=transfer.events.v1, key=k-43673
+2025-09-02 15:02:30,907 DEBUG Message sent topic=transfer.events.v1, key=k-19344
+2025-09-02 15:02:30,940 DEBUG Message sent topic=transfer.events.v1, key=k-65919
+2025-09-02 15:02:30,942 DEBUG Message sent topic=transfer.events.v1, key=k-60796
+2025-09-02 15:02:30,907 DEBUG Message sent topic=transfer.events.v1, key=k-68125
+2025-09-02 15:02:30,908 DEBUG Message sent topic=transfer.events.v1, key=k-21377
+2025-09-02 15:02:30,908 DEBUG Message sent topic=transfer.events.v1, key=k-82053
+2025-09-02 15:02:30,908 DEBUG Message sent topic=transfer.events.v1, key=k-56914
+2025-09-02 15:02:30,908 DEBUG Message sent topic=transfer.events.v1, key=k-77791
+2025-09-02 15:02:30,908 DEBUG Message sent topic=transfer.events.v1, key=k-58005
+2025-09-02 15:02:30,910 DEBUG Message sent topic=transfer.events.v1, key=k-98478
+2025-09-02 15:02:30,911 DEBUG Message sent topic=transfer.events.v1, key=k-37343
+2025-09-02 15:02:30,911 DEBUG Message sent topic=transfer.events.v1, key=k-45482
+2025-09-02 15:02:30,912 DEBUG Message sent topic=transfer.events.v1, key=k-54735
+2025-09-02 15:02:30,912 DEBUG Message sent topic=transfer.events.v1, key=k-70962
+2025-09-02 15:02:30,913 DEBUG Message sent topic=transfer.events.v1, key=k-74323
+2025-09-02 15:02:30,914 DEBUG Message sent topic=transfer.events.v1, key=k-76669
+2025-09-02 15:02:30,914 DEBUG Message sent topic=transfer.events.v1, key=k-58178
+2025-09-02 15:02:30,916 DEBUG Message sent topic=transfer.events.v1, key=k-34157
+2025-09-02 15:02:30,917 DEBUG Message sent topic=transfer.events.v1, key=k-58648
+2025-09-02 15:02:30,917 DEBUG Message sent topic=transfer.events.v1, key=k-4796
+2025-09-02 15:02:30,918 DEBUG Message sent topic=transfer.events.v1, key=k-32738
+2025-09-02 15:02:30,918 DEBUG Message sent topic=transfer.events.v1, key=k-66066
+2025-09-02 15:02:30,918 DEBUG Message sent topic=transfer.events.v1, key=k-91578
+2025-09-02 15:02:30,919 DEBUG Message sent topic=transfer.events.v1, key=k-29678
+2025-09-02 15:02:30,922 DEBUG Message sent topic=transfer.events.v1, key=k-17218
+2025-09-02 15:02:30,923 DEBUG Message sent topic=transfer.events.v1, key=k-39871
+2025-09-02 15:02:30,924 DEBUG Message sent topic=transfer.events.v1, key=k-34447
+2025-09-02 15:02:30,924 DEBUG Message sent topic=transfer.events.v1, key=k-22886
+2025-09-02 15:02:30,924 DEBUG Message sent topic=transfer.events.v1, key=k-32363
+2025-09-02 15:02:30,925 DEBUG Message sent topic=transfer.events.v1, key=k-26752
+2025-09-02 15:02:30,928 DEBUG Message sent topic=transfer.events.v1, key=k-92637
+2025-09-02 15:02:30,959 DEBUG Message sent topic=transfer.events.v1, key=k-76947
+2025-09-02 15:02:30,930 DEBUG Message sent topic=transfer.events.v1, key=k-84138
+2025-09-02 15:02:30,961 DEBUG Message sent topic=transfer.events.v1, key=k-33741
+2025-09-02 15:02:30,930 DEBUG Message sent topic=transfer.events.v1, key=k-96237
+2025-09-02 15:02:30,931 DEBUG Message sent topic=transfer.events.v1, key=k-42203
+2025-09-02 15:02:30,930 DEBUG Message sent topic=transfer.events.v1, key=k-86335
+2025-09-02 15:02:30,931 DEBUG Message sent topic=transfer.events.v1, key=k-89494
+2025-09-02 15:02:30,931 DEBUG Message sent topic=transfer.events.v1, key=k-45931
+2025-09-02 15:02:30,931 DEBUG Message sent topic=transfer.events.v1, key=k-38050
+2025-09-02 15:02:30,965 DEBUG Message sent topic=transfer.events.v1, key=k-72799
+2025-09-02 15:02:30,933 DEBUG Message sent topic=transfer.events.v1, key=k-98094
+2025-09-02 15:02:30,934 DEBUG Message sent topic=transfer.events.v1, key=k-43791
+2025-09-02 15:02:30,934 DEBUG Message sent topic=transfer.events.v1, key=k-65079
+2025-09-02 15:02:30,971 DEBUG Message sent topic=transfer.events.v1, key=k-49487
+2025-09-02 15:02:30,935 DEBUG Message sent topic=transfer.events.v1, key=k-82538
+2025-09-02 15:02:30,936 DEBUG Message sent topic=transfer.events.v1, key=k-72912
+2025-09-02 15:02:30,936 DEBUG Message sent topic=transfer.events.v1, key=k-82019
+2025-09-02 15:02:30,940 DEBUG Message sent topic=transfer.events.v1, key=k-58496
+2025-09-02 15:02:30,940 DEBUG Message sent topic=transfer.events.v1, key=k-65108
+2025-09-02 15:02:30,941 DEBUG Message sent topic=transfer.events.v1, key=k-44713
+2025-09-02 15:02:30,940 DEBUG Message sent topic=transfer.events.v1, key=k-6718
+2025-09-02 15:02:30,981 DEBUG Message sent topic=transfer.events.v1, key=k-55145
+2025-09-02 15:02:30,937 DEBUG Message sent topic=transfer.events.v1, key=k-57656
+2025-09-02 15:02:30,940 DEBUG Message sent topic=transfer.events.v1, key=k-26875
+2025-09-02 15:02:30,937 DEBUG Message sent topic=transfer.events.v1, key=k-15236
+2025-09-02 15:02:30,943 DEBUG Message sent topic=transfer.events.v1, key=k-67931
+2025-09-02 15:02:30,943 DEBUG Message sent topic=transfer.events.v1, key=k-38255
+2025-09-02 15:02:30,988 DEBUG Message sent topic=transfer.events.v1, key=k-79561
+2025-09-02 15:02:30,989 DEBUG Message sent topic=transfer.events.v1, key=k-22609
+2025-09-02 15:02:30,944 DEBUG Message sent topic=transfer.events.v1, key=k-72500
+2025-09-02 15:02:30,944 DEBUG Message sent topic=transfer.events.v1, key=k-38387
+2025-09-02 15:02:30,945 DEBUG Message sent topic=transfer.events.v1, key=k-92867
+2025-09-02 15:02:30,946 DEBUG Message sent topic=transfer.events.v1, key=k-83621
+2025-09-02 15:02:30,946 DEBUG Message sent topic=transfer.events.v1, key=k-53216
+2025-09-02 15:02:30,947 DEBUG Message sent topic=transfer.events.v1, key=k-57179
+2025-09-02 15:02:30,947 DEBUG Message sent topic=transfer.events.v1, key=k-17241
+2025-09-02 15:02:30,948 DEBUG Message sent topic=transfer.events.v1, key=k-28161
+2025-09-02 15:02:30,949 DEBUG Message sent topic=transfer.events.v1, key=k-35243
+2025-09-02 15:02:30,950 DEBUG Message sent topic=transfer.events.v1, key=k-86389
+2025-09-02 15:02:30,951 DEBUG Message sent topic=transfer.events.v1, key=k-50559
+2025-09-02 15:02:30,951 DEBUG Message sent topic=transfer.events.v1, key=k-61527
+2025-09-02 15:02:30,952 DEBUG Message sent topic=transfer.events.v1, key=k-77704
+2025-09-02 15:02:30,952 DEBUG Message sent topic=transfer.events.v1, key=k-99497
+2025-09-02 15:02:30,952 DEBUG Message sent topic=transfer.events.v1, key=k-92173
+2025-09-02 15:02:30,953 DEBUG Message sent topic=transfer.events.v1, key=k-96565
+2025-09-02 15:02:30,953 DEBUG Message sent topic=transfer.events.v1, key=k-90293
+2025-09-02 15:02:30,954 DEBUG Message sent topic=transfer.events.v1, key=k-99218
+2025-09-02 15:02:30,954 DEBUG Message sent topic=transfer.events.v1, key=k-32888
+2025-09-02 15:02:30,955 DEBUG Message sent topic=transfer.events.v1, key=k-68690
+2025-09-02 15:02:30,955 DEBUG Message sent topic=transfer.events.v1, key=k-32164
+2025-09-02 15:02:30,955 DEBUG Message sent topic=transfer.events.v1, key=k-13190
+2025-09-02 15:02:31,008 DEBUG Message sent topic=transfer.events.v1, key=k-57909
+2025-09-02 15:02:30,956 DEBUG Message sent topic=transfer.events.v1, key=k-59816
+2025-09-02 15:02:30,956 DEBUG Message sent topic=transfer.events.v1, key=k-38419
+2025-09-02 15:02:30,957 DEBUG Message sent topic=transfer.events.v1, key=k-33758
+2025-09-02 15:02:30,958 DEBUG Message sent topic=transfer.events.v1, key=k-9236
+2025-09-02 15:02:30,958 DEBUG Message sent topic=transfer.events.v1, key=k-11341
+2025-09-02 15:02:30,960 DEBUG Message sent topic=transfer.events.v1, key=k-44584
+2025-09-02 15:02:31,012 DEBUG Message sent topic=transfer.events.v1, key=k-85920
+2025-09-02 15:02:30,962 DEBUG Message sent topic=transfer.events.v1, key=k-7336
+2025-09-02 15:02:30,963 DEBUG Message sent topic=transfer.events.v1, key=k-61771
+2025-09-02 15:02:30,963 DEBUG Message sent topic=transfer.events.v1, key=k-88316
+2025-09-02 15:02:30,964 DEBUG Message sent topic=transfer.events.v1, key=k-44569
+2025-09-02 15:02:30,964 DEBUG Message sent topic=transfer.events.v1, key=k-85598
+2025-09-02 15:02:30,965 DEBUG Message sent topic=transfer.events.v1, key=k-29672
+2025-09-02 15:02:30,967 DEBUG Message sent topic=transfer.events.v1, key=k-69565
+2025-09-02 15:02:30,970 DEBUG Message sent topic=transfer.events.v1, key=k-63496
+2025-09-02 15:02:30,972 DEBUG Message sent topic=transfer.events.v1, key=k-94084
+2025-09-02 15:02:31,019 DEBUG Message sent topic=transfer.events.v1, key=k-97846
+2025-09-02 15:02:30,973 DEBUG Message sent topic=transfer.events.v1, key=k-36784
+2025-09-02 15:02:30,974 DEBUG Message sent topic=transfer.events.v1, key=k-36127
+2025-09-02 15:02:31,022 DEBUG Message sent topic=transfer.events.v1, key=k-29582
+2025-09-02 15:02:31,024 DEBUG Message sent topic=transfer.events.v1, key=k-8613
+2025-09-02 15:02:30,975 DEBUG Message sent topic=transfer.events.v1, key=k-26099
+2025-09-02 15:02:30,978 DEBUG Message sent topic=transfer.events.v1, key=k-92511
+2025-09-02 15:02:30,978 DEBUG Message sent topic=transfer.events.v1, key=k-71542
+2025-09-02 15:02:30,980 DEBUG Message sent topic=transfer.events.v1, key=k-39786
+2025-09-02 15:02:30,981 DEBUG Message sent topic=transfer.events.v1, key=k-55833
+2025-09-02 15:02:30,982 DEBUG Message sent topic=transfer.events.v1, key=k-53611
+2025-09-02 15:02:30,983 DEBUG Message sent topic=transfer.events.v1, key=k-12050
+2025-09-02 15:02:30,984 DEBUG Message sent topic=transfer.events.v1, key=k-46119
+2025-09-02 15:02:30,984 DEBUG Message sent topic=transfer.events.v1, key=k-82137
+2025-09-02 15:02:30,987 DEBUG Message sent topic=transfer.events.v1, key=k-19233
+2025-09-02 15:02:31,029 DEBUG Message sent topic=transfer.events.v1, key=k-77279
+2025-09-02 15:02:30,993 DEBUG Message sent topic=transfer.events.v1, key=k-42236
+2025-09-02 15:02:30,993 DEBUG Message sent topic=transfer.events.v1, key=k-3593
+2025-09-02 15:02:30,994 DEBUG Message sent topic=transfer.events.v1, key=k-47455
+2025-09-02 15:02:30,997 DEBUG Message sent topic=transfer.events.v1, key=k-42427
+2025-09-02 15:02:30,997 DEBUG Message sent topic=transfer.events.v1, key=k-2725
+2025-09-02 15:02:30,998 DEBUG Message sent topic=transfer.events.v1, key=k-89245
+2025-09-02 15:02:31,035 DEBUG Message sent topic=transfer.events.v1, key=k-53706
+2025-09-02 15:02:30,999 DEBUG Message sent topic=transfer.events.v1, key=k-92350
+2025-09-02 15:02:30,999 DEBUG Message sent topic=transfer.events.v1, key=k-93628
+2025-09-02 15:02:31,000 DEBUG Message sent topic=transfer.events.v1, key=k-49769
+2025-09-02 15:02:31,004 DEBUG Message sent topic=transfer.events.v1, key=k-77932
+2025-09-02 15:02:31,005 DEBUG Message sent topic=transfer.events.v1, key=k-27515
+2025-09-02 15:02:31,005 DEBUG Message sent topic=transfer.events.v1, key=k-52049
+2025-09-02 15:02:31,006 DEBUG Message sent topic=transfer.events.v1, key=k-3568
+2025-09-02 15:02:31,006 DEBUG Message sent topic=transfer.events.v1, key=k-43310
+2025-09-02 15:02:31,006 DEBUG Message sent topic=transfer.events.v1, key=k-92462
+2025-09-02 15:02:31,007 DEBUG Message sent topic=transfer.events.v1, key=k-22006
+2025-09-02 15:02:31,045 DEBUG Message sent topic=transfer.events.v1, key=k-91977
+2025-09-02 15:02:31,007 DEBUG Message sent topic=transfer.events.v1, key=k-33401
+2025-09-02 15:02:31,007 DEBUG Message sent topic=transfer.events.v1, key=k-6780
+2025-09-02 15:02:31,007 DEBUG Message sent topic=transfer.events.v1, key=k-54787
+2025-09-02 15:02:31,007 DEBUG Message sent topic=transfer.events.v1, key=k-64046
+2025-09-02 15:02:31,007 DEBUG Message sent topic=transfer.events.v1, key=k-27976
+2025-09-02 15:02:31,011 DEBUG Message sent topic=transfer.events.v1, key=k-78881
+2025-09-02 15:02:31,011 DEBUG Message sent topic=transfer.events.v1, key=k-20120
+2025-09-02 15:02:31,012 DEBUG Message sent topic=transfer.events.v1, key=k-20692
+2025-09-02 15:02:31,012 DEBUG Message sent topic=transfer.events.v1, key=k-86803
+2025-09-02 15:02:31,012 DEBUG Message sent topic=transfer.events.v1, key=k-67269
+2025-09-02 15:02:31,012 DEBUG Message sent topic=transfer.events.v1, key=k-96251
+2025-09-02 15:02:31,014 DEBUG Message sent topic=transfer.events.v1, key=k-88607
+2025-09-02 15:02:31,016 DEBUG Message sent topic=transfer.events.v1, key=k-86813
+2025-09-02 15:02:31,017 DEBUG Message sent topic=transfer.events.v1, key=k-42108
+2025-09-02 15:02:31,017 DEBUG Message sent topic=transfer.events.v1, key=k-39886
+2025-09-02 15:02:31,017 DEBUG Message sent topic=transfer.events.v1, key=k-14011
+2025-09-02 15:02:31,018 DEBUG Message sent topic=transfer.events.v1, key=k-61499
+2025-09-02 15:02:31,018 DEBUG Message sent topic=transfer.events.v1, key=k-1658
+2025-09-02 15:02:31,019 DEBUG Message sent topic=transfer.events.v1, key=k-73591
+2025-09-02 15:02:31,019 DEBUG Message sent topic=transfer.events.v1, key=k-98964
+2025-09-02 15:02:31,021 DEBUG Message sent topic=transfer.events.v1, key=k-62038
+2025-09-02 15:02:31,022 DEBUG Message sent topic=transfer.events.v1, key=k-84828
+2025-09-02 15:02:31,024 DEBUG Message sent topic=transfer.events.v1, key=k-43177
+2025-09-02 15:02:31,025 DEBUG Message sent topic=transfer.events.v1, key=k-3296
+2025-09-02 15:02:31,070 DEBUG Message sent topic=transfer.events.v1, key=k-44485
+2025-09-02 15:02:31,071 DEBUG Message sent topic=transfer.events.v1, key=k-32693
+2025-09-02 15:02:31,026 DEBUG Message sent topic=transfer.events.v1, key=k-17410
+2025-09-02 15:02:31,026 DEBUG Message sent topic=transfer.events.v1, key=k-63493
+2025-09-02 15:02:31,026 DEBUG Message sent topic=transfer.events.v1, key=k-46766
+2025-09-02 15:02:31,027 DEBUG Message sent topic=transfer.events.v1, key=k-1885
+2025-09-02 15:02:31,028 DEBUG Message sent topic=transfer.events.v1, key=k-92571
+2025-09-02 15:02:31,028 DEBUG Message sent topic=transfer.events.v1, key=k-82317
+2025-09-02 15:02:31,028 DEBUG Message sent topic=transfer.events.v1, key=k-61914
+2025-09-02 15:02:31,028 DEBUG Message sent topic=transfer.events.v1, key=k-72623
+2025-09-02 15:02:31,029 DEBUG Message sent topic=transfer.events.v1, key=k-39864
+2025-09-02 15:02:31,029 DEBUG Message sent topic=transfer.events.v1, key=k-66696
+2025-09-02 15:02:31,030 DEBUG Message sent topic=transfer.events.v1, key=k-38666
+2025-09-02 15:02:31,030 DEBUG Message sent topic=transfer.events.v1, key=k-76809
+2025-09-02 15:02:31,031 DEBUG Message sent topic=transfer.events.v1, key=k-88165
+2025-09-02 15:02:31,032 DEBUG Message sent topic=transfer.events.v1, key=k-59065
+2025-09-02 15:02:31,083 DEBUG Message sent topic=transfer.events.v1, key=k-60402
+2025-09-02 15:02:31,035 DEBUG Message sent topic=transfer.events.v1, key=k-54861
+2025-09-02 15:02:31,036 DEBUG Message sent topic=transfer.events.v1, key=k-19621
+2025-09-02 15:02:31,037 DEBUG Message sent topic=transfer.events.v1, key=k-47386
+2025-09-02 15:02:31,038 DEBUG Message sent topic=transfer.events.v1, key=k-98068
+2025-09-02 15:02:31,039 DEBUG Message sent topic=transfer.events.v1, key=k-97550
+2025-09-02 15:02:31,039 DEBUG Message sent topic=transfer.events.v1, key=k-39995
+2025-09-02 15:02:31,042 DEBUG Message sent topic=transfer.events.v1, key=k-42916
+2025-09-02 15:02:31,045 DEBUG Message sent topic=transfer.events.v1, key=k-2265
+2025-09-02 15:02:31,046 DEBUG Message sent topic=transfer.events.v1, key=k-49505
+2025-09-02 15:02:31,046 DEBUG Message sent topic=transfer.events.v1, key=k-72939
+2025-09-02 15:02:31,046 DEBUG Message sent topic=transfer.events.v1, key=k-89177
+2025-09-02 15:02:31,048 DEBUG Message sent topic=transfer.events.v1, key=k-57046
+2025-09-02 15:02:31,049 DEBUG Message sent topic=transfer.events.v1, key=k-64250
+2025-09-02 15:02:31,051 DEBUG Message sent topic=transfer.events.v1, key=k-80269
+2025-09-02 15:02:31,052 DEBUG Message sent topic=transfer.events.v1, key=k-6468
+2025-09-02 15:02:31,052 DEBUG Message sent topic=transfer.events.v1, key=k-97184
+2025-09-02 15:02:31,052 DEBUG Message sent topic=transfer.events.v1, key=k-75068
+2025-09-02 15:02:31,053 DEBUG Message sent topic=transfer.events.v1, key=k-92425
+2025-09-02 15:02:31,054 DEBUG Message sent topic=transfer.events.v1, key=k-96706
+2025-09-02 15:02:31,056 DEBUG Message sent topic=transfer.events.v1, key=k-17457
+2025-09-02 15:02:31,056 DEBUG Message sent topic=transfer.events.v1, key=k-41453
+2025-09-02 15:02:31,058 DEBUG Message sent topic=transfer.events.v1, key=k-80327
+2025-09-02 15:02:31,060 DEBUG Message sent topic=transfer.events.v1, key=k-71049
+2025-09-02 15:02:31,061 DEBUG Message sent topic=transfer.events.v1, key=k-96187
+2025-09-02 15:02:31,061 DEBUG Message sent topic=transfer.events.v1, key=k-81058
+2025-09-02 15:02:31,062 DEBUG Message sent topic=transfer.events.v1, key=k-68463
+2025-09-02 15:02:31,063 DEBUG Message sent topic=transfer.events.v1, key=k-56579
+2025-09-02 15:02:31,063 DEBUG Message sent topic=transfer.events.v1, key=k-5434
+2025-09-02 15:02:31,065 DEBUG Message sent topic=transfer.events.v1, key=k-87265
+2025-09-02 15:02:31,066 DEBUG Message sent topic=transfer.events.v1, key=k-41422
+2025-09-02 15:02:31,066 DEBUG Message sent topic=transfer.events.v1, key=k-74101
+2025-09-02 15:02:31,067 DEBUG Message sent topic=transfer.events.v1, key=k-25864
+2025-09-02 15:02:31,067 DEBUG Message sent topic=transfer.events.v1, key=k-18145
+2025-09-02 15:02:31,070 DEBUG Message sent topic=transfer.events.v1, key=k-29988
+2025-09-02 15:02:31,073 DEBUG Message sent topic=transfer.events.v1, key=k-81653
+2025-09-02 15:02:31,073 DEBUG Message sent topic=transfer.events.v1, key=k-86421
+2025-09-02 15:02:31,074 DEBUG Message sent topic=transfer.events.v1, key=k-10764
+2025-09-02 15:02:31,077 DEBUG Message sent topic=transfer.events.v1, key=k-52029
+2025-09-02 15:02:31,078 DEBUG Message sent topic=transfer.events.v1, key=k-76973
+2025-09-02 15:02:31,078 DEBUG Message sent topic=transfer.events.v1, key=k-11628
+2025-09-02 15:02:31,078 DEBUG Message sent topic=transfer.events.v1, key=k-90083
+2025-09-02 15:02:31,078 DEBUG Message sent topic=transfer.events.v1, key=k-59233
+2025-09-02 15:02:31,079 DEBUG Message sent topic=transfer.events.v1, key=k-66716
+2025-09-02 15:02:31,080 DEBUG Message sent topic=transfer.events.v1, key=k-40976
+2025-09-02 15:02:31,081 DEBUG Message sent topic=transfer.events.v1, key=k-74182
+2025-09-02 15:02:31,083 DEBUG Message sent topic=transfer.events.v1, key=k-61458
+2025-09-02 15:02:31,083 DEBUG Message sent topic=transfer.events.v1, key=k-52608
+2025-09-02 15:02:31,083 DEBUG Message sent topic=transfer.events.v1, key=k-54984
+2025-09-02 15:02:31,124 DEBUG Message sent topic=transfer.events.v1, key=k-73623
+2025-09-02 15:02:31,084 DEBUG Message sent topic=transfer.events.v1, key=k-83757
+2025-09-02 15:02:31,086 DEBUG Message sent topic=transfer.events.v1, key=k-1212
+2025-09-02 15:02:31,087 DEBUG Message sent topic=transfer.events.v1, key=k-61488
+2025-09-02 15:02:31,087 DEBUG Message sent topic=transfer.events.v1, key=k-97145
+2025-09-02 15:02:31,090 DEBUG Message sent topic=transfer.events.v1, key=k-97526
+2025-09-02 15:02:31,091 DEBUG Message sent topic=transfer.events.v1, key=k-49903
+2025-09-02 15:02:31,091 DEBUG Message sent topic=transfer.events.v1, key=k-89510
+2025-09-02 15:02:31,093 DEBUG Message sent topic=transfer.events.v1, key=k-84557
+2025-09-02 15:02:31,131 DEBUG Message sent topic=transfer.events.v1, key=k-71106
+2025-09-02 15:02:31,093 DEBUG Message sent topic=transfer.events.v1, key=k-54461
+2025-09-02 15:02:31,093 DEBUG Message sent topic=transfer.events.v1, key=k-68465
+2025-09-02 15:02:31,095 DEBUG Message sent topic=transfer.events.v1, key=k-41479
+2025-09-02 15:02:31,096 DEBUG Message sent topic=transfer.events.v1, key=k-799
+2025-09-02 15:02:31,096 DEBUG Message sent topic=transfer.events.v1, key=k-42440
+2025-09-02 15:02:31,134 DEBUG Message sent topic=transfer.events.v1, key=k-40018
+2025-09-02 15:02:31,135 DEBUG Message sent topic=transfer.events.v1, key=k-86586
+2025-09-02 15:02:31,137 DEBUG Message sent topic=transfer.events.v1, key=k-84629
+2025-09-02 15:02:31,096 DEBUG Message sent topic=transfer.events.v1, key=k-57973
+2025-09-02 15:02:31,096 DEBUG Message sent topic=transfer.events.v1, key=k-73277
+2025-09-02 15:02:31,096 DEBUG Message sent topic=transfer.events.v1, key=k-83864
+2025-09-02 15:02:31,096 DEBUG Message sent topic=transfer.events.v1, key=k-51531
+2025-09-02 15:02:31,097 DEBUG Message sent topic=transfer.events.v1, key=k-90274
+2025-09-02 15:02:31,097 DEBUG Message sent topic=transfer.events.v1, key=k-39014
+2025-09-02 15:02:31,097 DEBUG Message sent topic=transfer.events.v1, key=k-52745
+2025-09-02 15:02:31,098 DEBUG Message sent topic=transfer.events.v1, key=k-67935
+2025-09-02 15:02:31,098 DEBUG Message sent topic=transfer.events.v1, key=k-46748
+2025-09-02 15:02:31,100 DEBUG Message sent topic=transfer.events.v1, key=k-98794
+2025-09-02 15:02:31,100 DEBUG Message sent topic=transfer.events.v1, key=k-96493
+2025-09-02 15:02:31,100 DEBUG Message sent topic=transfer.events.v1, key=k-34477
+2025-09-02 15:02:31,100 DEBUG Message sent topic=transfer.events.v1, key=k-95291
+2025-09-02 15:02:31,101 DEBUG Message sent topic=transfer.events.v1, key=k-59794
+2025-09-02 15:02:31,101 DEBUG Message sent topic=transfer.events.v1, key=k-95626
+2025-09-02 15:02:31,102 DEBUG Message sent topic=transfer.events.v1, key=k-5573
+2025-09-02 15:02:31,102 DEBUG Message sent topic=transfer.events.v1, key=k-94598
+2025-09-02 15:02:31,103 DEBUG Message sent topic=transfer.events.v1, key=k-46114
+2025-09-02 15:02:31,103 DEBUG Message sent topic=transfer.events.v1, key=k-26711
+2025-09-02 15:02:31,104 DEBUG Message sent topic=transfer.events.v1, key=k-73415
+2025-09-02 15:02:31,104 DEBUG Message sent topic=transfer.events.v1, key=k-7094
+2025-09-02 15:02:31,105 DEBUG Message sent topic=transfer.events.v1, key=k-46516
+2025-09-02 15:02:31,106 DEBUG Message sent topic=transfer.events.v1, key=k-57489
+2025-09-02 15:02:31,106 DEBUG Message sent topic=transfer.events.v1, key=k-82524
+2025-09-02 15:02:31,107 DEBUG Message sent topic=transfer.events.v1, key=k-86695
+2025-09-02 15:02:31,107 DEBUG Message sent topic=transfer.events.v1, key=k-28360
+2025-09-02 15:02:31,108 DEBUG Message sent topic=transfer.events.v1, key=k-7122
+2025-09-02 15:02:31,109 DEBUG Message sent topic=transfer.events.v1, key=k-2768
+2025-09-02 15:02:31,111 DEBUG Message sent topic=transfer.events.v1, key=k-60780
+2025-09-02 15:02:31,166 DEBUG Message sent topic=transfer.events.v1, key=k-93343
+2025-09-02 15:02:31,114 DEBUG Message sent topic=transfer.events.v1, key=k-80728
+2025-09-02 15:02:31,117 DEBUG Message sent topic=transfer.events.v1, key=k-48266
+2025-09-02 15:02:31,119 DEBUG Message sent topic=transfer.events.v1, key=k-69889
+2025-09-02 15:02:31,119 DEBUG Message sent topic=transfer.events.v1, key=k-15174
+2025-09-02 15:02:31,120 DEBUG Message sent topic=transfer.events.v1, key=k-28139
+2025-09-02 15:02:31,122 DEBUG Message sent topic=transfer.events.v1, key=k-73134
+2025-09-02 15:02:31,125 DEBUG Message sent topic=transfer.events.v1, key=k-55256
+2025-09-02 15:02:31,125 DEBUG Message sent topic=transfer.events.v1, key=k-83403
+2025-09-02 15:02:31,130 DEBUG Message sent topic=transfer.events.v1, key=k-81056
+2025-09-02 15:02:31,131 DEBUG Message sent topic=transfer.events.v1, key=k-46383
+2025-09-02 15:02:31,131 DEBUG Message sent topic=transfer.events.v1, key=k-3661
+2025-09-02 15:02:31,132 DEBUG Message sent topic=transfer.events.v1, key=k-56280
+2025-09-02 15:02:31,132 DEBUG Message sent topic=transfer.events.v1, key=k-13418
+2025-09-02 15:02:31,132 DEBUG Message sent topic=transfer.events.v1, key=k-39782
+2025-09-02 15:02:31,132 DEBUG Message sent topic=transfer.events.v1, key=k-76693
+2025-09-02 15:02:31,132 DEBUG Message sent topic=transfer.events.v1, key=k-71103
+2025-09-02 15:02:31,133 DEBUG Message sent topic=transfer.events.v1, key=k-94154
+2025-09-02 15:02:31,133 DEBUG Message sent topic=transfer.events.v1, key=k-85841
+2025-09-02 15:02:31,133 DEBUG Message sent topic=transfer.events.v1, key=k-79001
+2025-09-02 15:02:31,134 DEBUG Message sent topic=transfer.events.v1, key=k-94363
+2025-09-02 15:02:31,138 DEBUG Message sent topic=transfer.events.v1, key=k-14352
+2025-09-02 15:02:31,144 DEBUG Message sent topic=transfer.events.v1, key=k-5611
+2025-09-02 15:02:31,184 DEBUG Message sent topic=transfer.events.v1, key=k-43165
+2025-09-02 15:02:31,150 DEBUG Message sent topic=transfer.events.v1, key=k-35867
+2025-09-02 15:02:31,186 DEBUG Message sent topic=transfer.events.v1, key=k-78111
+2025-09-02 15:02:31,150 DEBUG Message sent topic=transfer.events.v1, key=k-58319
+2025-09-02 15:02:31,150 DEBUG Message sent topic=transfer.events.v1, key=k-49439
+2025-09-02 15:02:31,150 DEBUG Message sent topic=transfer.events.v1, key=k-88464
+2025-09-02 15:02:31,151 DEBUG Message sent topic=transfer.events.v1, key=k-37865
+2025-09-02 15:02:31,151 DEBUG Message sent topic=transfer.events.v1, key=k-35344
+2025-09-02 15:02:31,151 DEBUG Message sent topic=transfer.events.v1, key=k-79047
+2025-09-02 15:02:31,151 DEBUG Message sent topic=transfer.events.v1, key=k-93774
+2025-09-02 15:02:31,151 DEBUG Message sent topic=transfer.events.v1, key=k-41684
+2025-09-02 15:02:31,151 DEBUG Message sent topic=transfer.events.v1, key=k-64500
+2025-09-02 15:02:31,152 DEBUG Message sent topic=transfer.events.v1, key=k-9919
+2025-09-02 15:02:31,152 DEBUG Message sent topic=transfer.events.v1, key=k-19979
+2025-09-02 15:02:31,153 DEBUG Message sent topic=transfer.events.v1, key=k-77621
+2025-09-02 15:02:31,154 DEBUG Message sent topic=transfer.events.v1, key=k-49611
+2025-09-02 15:02:31,154 DEBUG Message sent topic=transfer.events.v1, key=k-65999
+2025-09-02 15:02:31,156 DEBUG Message sent topic=transfer.events.v1, key=k-32357
+2025-09-02 15:02:31,156 DEBUG Message sent topic=transfer.events.v1, key=k-14357
+2025-09-02 15:02:31,157 DEBUG Message sent topic=transfer.events.v1, key=k-35725
+2025-09-02 15:02:31,158 DEBUG Message sent topic=transfer.events.v1, key=k-96984
+2025-09-02 15:02:31,160 DEBUG Message sent topic=transfer.events.v1, key=k-56760
+2025-09-02 15:02:31,160 DEBUG Message sent topic=transfer.events.v1, key=k-51439
+2025-09-02 15:02:31,161 DEBUG Message sent topic=transfer.events.v1, key=k-56981
+2025-09-02 15:02:31,163 DEBUG Message sent topic=transfer.events.v1, key=k-64357
+2025-09-02 15:02:31,210 DEBUG Message sent topic=transfer.events.v1, key=k-77110
+2025-09-02 15:02:31,164 DEBUG Message sent topic=transfer.events.v1, key=k-39359
+2025-09-02 15:02:31,164 DEBUG Message sent topic=transfer.events.v1, key=k-18507
+2025-09-02 15:02:31,165 DEBUG Message sent topic=transfer.events.v1, key=k-62951
+2025-09-02 15:02:31,165 DEBUG Message sent topic=transfer.events.v1, key=k-86305
+2025-09-02 15:02:31,167 DEBUG Message sent topic=transfer.events.v1, key=k-55193
+2025-09-02 15:02:31,167 DEBUG Message sent topic=transfer.events.v1, key=k-40941
+2025-09-02 15:02:31,168 DEBUG Message sent topic=transfer.events.v1, key=k-13241
+2025-09-02 15:02:31,170 DEBUG Message sent topic=transfer.events.v1, key=k-15078
+2025-09-02 15:02:31,170 DEBUG Message sent topic=transfer.events.v1, key=k-55077
+2025-09-02 15:02:31,171 DEBUG Message sent topic=transfer.events.v1, key=k-38913
+2025-09-02 15:02:31,222 DEBUG Message sent topic=transfer.events.v1, key=k-11833
+2025-09-02 15:02:31,172 DEBUG Message sent topic=transfer.events.v1, key=k-4637
+2025-09-02 15:02:31,174 DEBUG Message sent topic=transfer.events.v1, key=k-42075
+2025-09-02 15:02:31,175 DEBUG Message sent topic=transfer.events.v1, key=k-26824
+2025-09-02 15:02:31,176 DEBUG Message sent topic=transfer.events.v1, key=k-3328
+2025-09-02 15:02:31,176 DEBUG Message sent topic=transfer.events.v1, key=k-54147
+2025-09-02 15:02:31,177 DEBUG Message sent topic=transfer.events.v1, key=k-96944
+2025-09-02 15:02:31,178 DEBUG Message sent topic=transfer.events.v1, key=k-44583
+2025-09-02 15:02:31,236 DEBUG Message sent topic=transfer.events.v1, key=k-67221
+2025-09-02 15:02:31,179 DEBUG Message sent topic=transfer.events.v1, key=k-43703
+2025-09-02 15:02:31,183 DEBUG Message sent topic=transfer.events.v1, key=k-47781
+2025-09-02 15:02:31,184 DEBUG Message sent topic=transfer.events.v1, key=k-36560
+2025-09-02 15:02:31,185 DEBUG Message sent topic=transfer.events.v1, key=k-18382
+2025-09-02 15:02:31,185 DEBUG Message sent topic=transfer.events.v1, key=k-3144
+2025-09-02 15:02:31,185 DEBUG Message sent topic=transfer.events.v1, key=k-51211
+2025-09-02 15:02:31,185 DEBUG Message sent topic=transfer.events.v1, key=k-72845
+2025-09-02 15:02:31,185 DEBUG Message sent topic=transfer.events.v1, key=k-61939
+2025-09-02 15:02:31,253 DEBUG Message sent topic=transfer.events.v1, key=k-82411
+2025-09-02 15:02:31,186 DEBUG Message sent topic=transfer.events.v1, key=k-18734
+2025-09-02 15:02:31,186 DEBUG Message sent topic=transfer.events.v1, key=k-92833
+2025-09-02 15:02:31,186 DEBUG Message sent topic=transfer.events.v1, key=k-72357
+2025-09-02 15:02:31,188 DEBUG Message sent topic=transfer.events.v1, key=k-51520
+2025-09-02 15:02:31,188 DEBUG Message sent topic=transfer.events.v1, key=k-23812
+2025-09-02 15:02:31,190 DEBUG Message sent topic=transfer.events.v1, key=k-17717
+2025-09-02 15:02:31,190 DEBUG Message sent topic=transfer.events.v1, key=k-21298
+2025-09-02 15:02:31,260 DEBUG Message sent topic=transfer.events.v1, key=k-91160
+2025-09-02 15:02:31,192 DEBUG Message sent topic=transfer.events.v1, key=k-4656
+2025-09-02 15:02:31,196 DEBUG Message sent topic=transfer.events.v1, key=k-87491
+2025-09-02 15:02:31,196 DEBUG Message sent topic=transfer.events.v1, key=k-59419
+2025-09-02 15:02:31,196 DEBUG Message sent topic=transfer.events.v1, key=k-35723
+2025-09-02 15:02:31,199 DEBUG Message sent topic=transfer.events.v1, key=k-98073
+2025-09-02 15:02:31,199 DEBUG Message sent topic=transfer.events.v1, key=k-66347
+2025-09-02 15:02:31,200 DEBUG Message sent topic=transfer.events.v1, key=k-43768
+2025-09-02 15:02:31,201 DEBUG Message sent topic=transfer.events.v1, key=k-95172
+2025-09-02 15:02:31,201 DEBUG Message sent topic=transfer.events.v1, key=k-84750
+2025-09-02 15:02:31,268 DEBUG Message sent topic=transfer.events.v1, key=k-87853
+2025-09-02 15:02:31,201 DEBUG Message sent topic=transfer.events.v1, key=k-87495
+2025-09-02 15:02:31,204 DEBUG Message sent topic=transfer.events.v1, key=k-91572
+2025-09-02 15:02:31,209 DEBUG Message sent topic=transfer.events.v1, key=k-13510
+2025-09-02 15:02:31,207 DEBUG Message sent topic=transfer.events.v1, key=k-53726
+2025-09-02 15:02:31,210 DEBUG Message sent topic=transfer.events.v1, key=k-63666
+2025-09-02 15:02:31,210 DEBUG Message sent topic=transfer.events.v1, key=k-57615
+2025-09-02 15:02:31,211 DEBUG Message sent topic=transfer.events.v1, key=k-74864
+2025-09-02 15:02:31,211 DEBUG Message sent topic=transfer.events.v1, key=k-39775
+2025-09-02 15:02:31,276 DEBUG Message sent topic=transfer.events.v1, key=k-8495
+2025-09-02 15:02:31,277 DEBUG Message sent topic=transfer.events.v1, key=k-32044
+2025-09-02 15:02:31,212 DEBUG Message sent topic=transfer.events.v1, key=k-5176
+2025-09-02 15:02:31,212 DEBUG Message sent topic=transfer.events.v1, key=k-41639
+2025-09-02 15:02:31,213 DEBUG Message sent topic=transfer.events.v1, key=k-65101
+2025-09-02 15:02:31,214 DEBUG Message sent topic=transfer.events.v1, key=k-53212
+2025-09-02 15:02:31,215 DEBUG Message sent topic=transfer.events.v1, key=k-37718
+2025-09-02 15:02:31,217 DEBUG Message sent topic=transfer.events.v1, key=k-96204
+2025-09-02 15:02:31,219 DEBUG Message sent topic=transfer.events.v1, key=k-47393
+2025-09-02 15:02:31,221 DEBUG Message sent topic=transfer.events.v1, key=k-31640
+2025-09-02 15:02:31,222 DEBUG Message sent topic=transfer.events.v1, key=k-25699
+2025-09-02 15:02:31,225 DEBUG Message sent topic=transfer.events.v1, key=k-79815
+2025-09-02 15:02:31,225 DEBUG Message sent topic=transfer.events.v1, key=k-92844
+2025-09-02 15:02:31,226 DEBUG Message sent topic=transfer.events.v1, key=k-91793
+2025-09-02 15:02:31,228 DEBUG Message sent topic=transfer.events.v1, key=k-44620
+2025-09-02 15:02:31,231 DEBUG Message sent topic=transfer.events.v1, key=k-20857
+2025-09-02 15:02:31,231 DEBUG Message sent topic=transfer.events.v1, key=k-81093
+2025-09-02 15:02:31,231 DEBUG Message sent topic=transfer.events.v1, key=k-19887
+2025-09-02 15:02:31,232 DEBUG Message sent topic=transfer.events.v1, key=k-4462
+2025-09-02 15:02:31,240 DEBUG Message sent topic=transfer.events.v1, key=k-47439
+2025-09-02 15:02:31,242 DEBUG Message sent topic=transfer.events.v1, key=k-86008
+2025-09-02 15:02:31,246 DEBUG Message sent topic=transfer.events.v1, key=k-30383
+2025-09-02 15:02:31,246 DEBUG Message sent topic=transfer.events.v1, key=k-95917
+2025-09-02 15:02:31,246 DEBUG Message sent topic=transfer.events.v1, key=k-93227
+2025-09-02 15:02:31,248 DEBUG Message sent topic=transfer.events.v1, key=k-36347
+2025-09-02 15:02:31,253 DEBUG Message sent topic=transfer.events.v1, key=k-21789
+2025-09-02 15:02:31,254 DEBUG Message sent topic=transfer.events.v1, key=k-58911
+2025-09-02 15:02:31,256 DEBUG Message sent topic=transfer.events.v1, key=k-51953
+2025-09-02 15:02:31,256 DEBUG Message sent topic=transfer.events.v1, key=k-45972
+2025-09-02 15:02:31,256 DEBUG Message sent topic=transfer.events.v1, key=k-86321
+2025-09-02 15:02:31,257 DEBUG Message sent topic=transfer.events.v1, key=k-22075
+2025-09-02 15:02:31,261 DEBUG Message sent topic=transfer.events.v1, key=k-95545
+2025-09-02 15:02:31,305 DEBUG Message sent topic=transfer.events.v1, key=k-92683
+2025-09-02 15:02:31,264 DEBUG Message sent topic=transfer.events.v1, key=k-46981
+2025-09-02 15:02:31,264 DEBUG Message sent topic=transfer.events.v1, key=k-5101
+2025-09-02 15:02:31,307 DEBUG Message sent topic=transfer.events.v1, key=k-20661
+2025-09-02 15:02:31,268 DEBUG Message sent topic=transfer.events.v1, key=k-8938
+2025-09-02 15:02:31,268 DEBUG Message sent topic=transfer.events.v1, key=k-97201
+2025-09-02 15:02:31,268 DEBUG Message sent topic=transfer.events.v1, key=k-13839
+2025-09-02 15:02:31,268 DEBUG Message sent topic=transfer.events.v1, key=k-37718
+2025-09-02 15:02:31,268 DEBUG Message sent topic=transfer.events.v1, key=k-12575
+2025-09-02 15:02:31,268 DEBUG Message sent topic=transfer.events.v1, key=k-95848
+2025-09-02 15:02:31,268 DEBUG Message sent topic=transfer.events.v1, key=k-49630
+2025-09-02 15:02:31,268 DEBUG Message sent topic=transfer.events.v1, key=k-68096
+2025-09-02 15:02:31,270 DEBUG Message sent topic=transfer.events.v1, key=k-75700
+2025-09-02 15:02:31,270 DEBUG Message sent topic=transfer.events.v1, key=k-60552
+2025-09-02 15:02:31,318 DEBUG Message sent topic=transfer.events.v1, key=k-76787
+2025-09-02 15:02:31,271 DEBUG Message sent topic=transfer.events.v1, key=k-54902
+2025-09-02 15:02:31,271 DEBUG Message sent topic=transfer.events.v1, key=k-1946
+2025-09-02 15:02:31,319 DEBUG Message sent topic=transfer.events.v1, key=k-77299
+2025-09-02 15:02:31,273 DEBUG Message sent topic=transfer.events.v1, key=k-11259
+2025-09-02 15:02:31,274 DEBUG Message sent topic=transfer.events.v1, key=k-49607
+2025-09-02 15:02:31,274 DEBUG Message sent topic=transfer.events.v1, key=k-73097
+2025-09-02 15:02:31,274 DEBUG Message sent topic=transfer.events.v1, key=k-72023
+2025-09-02 15:02:31,277 DEBUG Message sent topic=transfer.events.v1, key=k-93706
+2025-09-02 15:02:31,278 DEBUG Message sent topic=transfer.events.v1, key=k-68367
+2025-09-02 15:02:31,322 DEBUG Message sent topic=transfer.events.v1, key=k-6682
+2025-09-02 15:02:31,279 DEBUG Message sent topic=transfer.events.v1, key=k-78598
+2025-09-02 15:02:31,279 DEBUG Message sent topic=transfer.events.v1, key=k-90105
+2025-09-02 15:02:31,280 DEBUG Message sent topic=transfer.events.v1, key=k-47624
+2025-09-02 15:02:31,280 DEBUG Message sent topic=transfer.events.v1, key=k-27183
+2025-09-02 15:02:31,281 DEBUG Message sent topic=transfer.events.v1, key=k-87874
+2025-09-02 15:02:31,281 DEBUG Message sent topic=transfer.events.v1, key=k-88792
+2025-09-02 15:02:31,281 DEBUG Message sent topic=transfer.events.v1, key=k-91217
+2025-09-02 15:02:31,281 DEBUG Message sent topic=transfer.events.v1, key=k-65367
+2025-09-02 15:02:31,283 DEBUG Message sent topic=transfer.events.v1, key=k-76578
+2025-09-02 15:02:31,286 DEBUG Message sent topic=transfer.events.v1, key=k-99849
+2025-09-02 15:02:31,287 DEBUG Message sent topic=transfer.events.v1, key=k-47754
+2025-09-02 15:02:31,287 DEBUG Message sent topic=transfer.events.v1, key=k-18873
+2025-09-02 15:02:31,333 DEBUG Message sent topic=transfer.events.v1, key=k-96886
+2025-09-02 15:02:31,334 DEBUG Message sent topic=transfer.events.v1, key=k-80540
+2025-09-02 15:02:31,290 DEBUG Message sent topic=transfer.events.v1, key=k-77391
+2025-09-02 15:02:31,291 DEBUG Message sent topic=transfer.events.v1, key=k-42796
+2025-09-02 15:02:31,292 DEBUG Message sent topic=transfer.events.v1, key=k-8057
+2025-09-02 15:02:31,294 DEBUG Message sent topic=transfer.events.v1, key=k-83576
+2025-09-02 15:02:31,294 DEBUG Message sent topic=transfer.events.v1, key=k-73675
+2025-09-02 15:02:31,339 DEBUG Message sent topic=transfer.events.v1, key=k-46717
+2025-09-02 15:02:31,295 DEBUG Message sent topic=transfer.events.v1, key=k-55579
+2025-09-02 15:02:31,340 DEBUG Message sent topic=transfer.events.v1, key=k-33226
+2025-09-02 15:02:31,297 DEBUG Message sent topic=transfer.events.v1, key=k-92628
+2025-09-02 15:02:31,298 DEBUG Message sent topic=transfer.events.v1, key=k-41505
+2025-09-02 15:02:31,299 DEBUG Message sent topic=transfer.events.v1, key=k-86733
+2025-09-02 15:02:31,300 DEBUG Message sent topic=transfer.events.v1, key=k-89188
+2025-09-02 15:02:31,300 DEBUG Message sent topic=transfer.events.v1, key=k-56558
+2025-09-02 15:02:31,302 DEBUG Message sent topic=transfer.events.v1, key=k-83181
+2025-09-02 15:02:31,303 DEBUG Message sent topic=transfer.events.v1, key=k-18507
+2025-09-02 15:02:31,304 DEBUG Message sent topic=transfer.events.v1, key=k-40145
+2025-09-02 15:02:31,304 DEBUG Message sent topic=transfer.events.v1, key=k-67475
+2025-09-02 15:02:31,304 DEBUG Message sent topic=transfer.events.v1, key=k-93449
+2025-09-02 15:02:31,305 DEBUG Message sent topic=transfer.events.v1, key=k-31627
+2025-09-02 15:02:31,306 DEBUG Message sent topic=transfer.events.v1, key=k-22562
+2025-09-02 15:02:31,307 DEBUG Message sent topic=transfer.events.v1, key=k-93512
+2025-09-02 15:02:31,307 DEBUG Message sent topic=transfer.events.v1, key=k-25133
+2025-09-02 15:02:31,308 DEBUG Message sent topic=transfer.events.v1, key=k-88149
+2025-09-02 15:02:31,309 DEBUG Message sent topic=transfer.events.v1, key=k-81072
+2025-09-02 15:02:31,310 DEBUG Message sent topic=transfer.events.v1, key=k-218
+2025-09-02 15:02:31,310 DEBUG Message sent topic=transfer.events.v1, key=k-12174
+2025-09-02 15:02:31,311 DEBUG Message sent topic=transfer.events.v1, key=k-47538
+2025-09-02 15:02:31,317 DEBUG Message sent topic=transfer.events.v1, key=k-14553
+2025-09-02 15:02:31,318 DEBUG Message sent topic=transfer.events.v1, key=k-38313
+2025-09-02 15:02:31,318 DEBUG Message sent topic=transfer.events.v1, key=k-9193
+2025-09-02 15:02:31,318 DEBUG Message sent topic=transfer.events.v1, key=k-78544
+2025-09-02 15:02:31,319 DEBUG Message sent topic=transfer.events.v1, key=k-56694
+2025-09-02 15:02:31,319 DEBUG Message sent topic=transfer.events.v1, key=k-48030
+2025-09-02 15:02:31,320 DEBUG Message sent topic=transfer.events.v1, key=k-18617
+2025-09-02 15:02:31,379 DEBUG Message sent topic=transfer.events.v1, key=k-9832
+2025-09-02 15:02:31,320 DEBUG Message sent topic=transfer.events.v1, key=k-90091
+2025-09-02 15:02:31,322 DEBUG Message sent topic=transfer.events.v1, key=k-2526
+2025-09-02 15:02:31,322 DEBUG Message sent topic=transfer.events.v1, key=k-53954
+2025-09-02 15:02:31,322 DEBUG Message sent topic=transfer.events.v1, key=k-45870
+2025-09-02 15:02:31,323 DEBUG Message sent topic=transfer.events.v1, key=k-59931
+2025-09-02 15:02:31,323 DEBUG Message sent topic=transfer.events.v1, key=k-73897
+2025-09-02 15:02:31,325 DEBUG Message sent topic=transfer.events.v1, key=k-15617
+2025-09-02 15:02:31,325 DEBUG Message sent topic=transfer.events.v1, key=k-86405
+2025-09-02 15:02:31,325 DEBUG Message sent topic=transfer.events.v1, key=k-81501
+2025-09-02 15:02:31,327 DEBUG Message sent topic=transfer.events.v1, key=k-5902
+2025-09-02 15:02:31,331 DEBUG Message sent topic=transfer.events.v1, key=k-51059
+2025-09-02 15:02:31,331 DEBUG Message sent topic=transfer.events.v1, key=k-24292
+2025-09-02 15:02:31,332 DEBUG Message sent topic=transfer.events.v1, key=k-21595
+2025-09-02 15:02:31,333 DEBUG Message sent topic=transfer.events.v1, key=k-31173
+2025-09-02 15:02:31,333 DEBUG Message sent topic=transfer.events.v1, key=k-2838
+2025-09-02 15:02:31,334 DEBUG Message sent topic=transfer.events.v1, key=k-54666
+2025-09-02 15:02:31,408 DEBUG Message sent topic=transfer.events.v1, key=k-66851
+2025-09-02 15:02:31,335 DEBUG Message sent topic=transfer.events.v1, key=k-49425
+2025-09-02 15:02:31,336 DEBUG Message sent topic=transfer.events.v1, key=k-50491
+2025-09-02 15:02:31,337 DEBUG Message sent topic=transfer.events.v1, key=k-49797
+2025-09-02 15:02:31,337 DEBUG Message sent topic=transfer.events.v1, key=k-73505
+2025-09-02 15:02:31,419 DEBUG Message sent topic=transfer.events.v1, key=k-96718
+2025-09-02 15:02:31,338 DEBUG Message sent topic=transfer.events.v1, key=k-98778
+2025-09-02 15:02:31,339 DEBUG Message sent topic=transfer.events.v1, key=k-33816
+2025-09-02 15:02:31,347 DEBUG Message sent topic=transfer.events.v1, key=k-19764
+2025-09-02 15:02:31,350 DEBUG Message sent topic=transfer.events.v1, key=k-32950
+2025-09-02 15:02:31,352 DEBUG Message sent topic=transfer.events.v1, key=k-13681
+2025-09-02 15:02:31,355 DEBUG Message sent topic=transfer.events.v1, key=k-21834
+2025-09-02 15:02:31,357 DEBUG Message sent topic=transfer.events.v1, key=k-34364
+2025-09-02 15:02:31,357 DEBUG Message sent topic=transfer.events.v1, key=k-39818
+2025-09-02 15:02:31,358 DEBUG Message sent topic=transfer.events.v1, key=k-16619
+2025-09-02 15:02:31,359 DEBUG Message sent topic=transfer.events.v1, key=k-37873
+2025-09-02 15:02:31,359 DEBUG Message sent topic=transfer.events.v1, key=k-11243
+2025-09-02 15:02:31,360 DEBUG Message sent topic=transfer.events.v1, key=k-57514
+2025-09-02 15:02:31,360 DEBUG Message sent topic=transfer.events.v1, key=k-58851
+2025-09-02 15:02:31,361 DEBUG Message sent topic=transfer.events.v1, key=k-99247
+2025-09-02 15:02:31,362 DEBUG Message sent topic=transfer.events.v1, key=k-6029
+2025-09-02 15:02:31,363 DEBUG Message sent topic=transfer.events.v1, key=k-71045
+2025-09-02 15:02:31,366 DEBUG Message sent topic=transfer.events.v1, key=k-49032
+2025-09-02 15:02:31,368 DEBUG Message sent topic=transfer.events.v1, key=k-37428
+2025-09-02 15:02:31,370 DEBUG Message sent topic=transfer.events.v1, key=k-74753
+2025-09-02 15:02:31,377 DEBUG Message sent topic=transfer.events.v1, key=k-17413
+2025-09-02 15:02:31,377 DEBUG Message sent topic=transfer.events.v1, key=k-21886
+2025-09-02 15:02:31,378 DEBUG Message sent topic=transfer.events.v1, key=k-84254
+2025-09-02 15:02:31,378 DEBUG Message sent topic=transfer.events.v1, key=k-26124
+2025-09-02 15:02:31,379 DEBUG Message sent topic=transfer.events.v1, key=k-4609
+2025-09-02 15:02:31,379 DEBUG Message sent topic=transfer.events.v1, key=k-54834
+2025-09-02 15:02:31,383 DEBUG Message sent topic=transfer.events.v1, key=k-99405
+2025-09-02 15:02:31,383 DEBUG Message sent topic=transfer.events.v1, key=k-91387
+2025-09-02 15:02:31,384 DEBUG Message sent topic=transfer.events.v1, key=k-87125
+2025-09-02 15:02:31,384 DEBUG Message sent topic=transfer.events.v1, key=k-59053
+2025-09-02 15:02:31,384 DEBUG Message sent topic=transfer.events.v1, key=k-56988
+2025-09-02 15:02:31,384 DEBUG Message sent topic=transfer.events.v1, key=k-54141
+2025-09-02 15:02:31,387 DEBUG Message sent topic=transfer.events.v1, key=k-35052
+2025-09-02 15:02:31,388 DEBUG Message sent topic=transfer.events.v1, key=k-5086
+2025-09-02 15:02:31,389 DEBUG Message sent topic=transfer.events.v1, key=k-34863
+2025-09-02 15:02:31,389 DEBUG Message sent topic=transfer.events.v1, key=k-87404
+2025-09-02 15:02:31,391 DEBUG Message sent topic=transfer.events.v1, key=k-24005
+2025-09-02 15:02:31,393 DEBUG Message sent topic=transfer.events.v1, key=k-77796
+2025-09-02 15:02:31,395 DEBUG Message sent topic=transfer.events.v1, key=k-73146
+2025-09-02 15:02:31,395 DEBUG Message sent topic=transfer.events.v1, key=k-33011
+2025-09-02 15:02:31,397 DEBUG Message sent topic=transfer.events.v1, key=k-59981
+2025-09-02 15:02:31,398 DEBUG Message sent topic=transfer.events.v1, key=k-96992
+2025-09-02 15:02:31,400 DEBUG Message sent topic=transfer.events.v1, key=k-38058
+2025-09-02 15:02:31,402 DEBUG Message sent topic=transfer.events.v1, key=k-87970
+2025-09-02 15:02:31,408 DEBUG Message sent topic=transfer.events.v1, key=k-4074
+2025-09-02 15:02:31,409 DEBUG Message sent topic=transfer.events.v1, key=k-12446
+2025-09-02 15:02:31,414 DEBUG Message sent topic=transfer.events.v1, key=k-20582
+2025-09-02 15:02:31,414 DEBUG Message sent topic=transfer.events.v1, key=k-78533
+2025-09-02 15:02:31,415 DEBUG Message sent topic=transfer.events.v1, key=k-73138
+2025-09-02 15:02:31,418 DEBUG Message sent topic=transfer.events.v1, key=k-70703
+2025-09-02 15:02:31,422 DEBUG Message sent topic=transfer.events.v1, key=k-55975
+2025-09-02 15:02:31,428 DEBUG Message sent topic=transfer.events.v1, key=k-80937
+2025-09-02 15:02:31,436 DEBUG Message sent topic=transfer.events.v1, key=k-46178
+2025-09-02 15:02:31,451 DEBUG Message sent topic=transfer.events.v1, key=k-5733
+2025-09-02 15:02:31,455 DEBUG Message sent topic=transfer.events.v1, key=k-67860
+2025-09-02 15:02:31,458 DEBUG Message sent topic=transfer.events.v1, key=k-92209
+2025-09-02 15:02:31,460 DEBUG Message sent topic=transfer.events.v1, key=k-74736
+2025-09-02 15:02:31,462 DEBUG Message sent topic=transfer.events.v1, key=k-7552
+2025-09-02 15:02:31,462 DEBUG Message sent topic=transfer.events.v1, key=k-66162
+2025-09-02 15:02:31,463 DEBUG Message sent topic=transfer.events.v1, key=k-9081
+2025-09-02 15:02:31,470 DEBUG Message sent topic=transfer.events.v1, key=k-4920
+2025-09-02 15:02:31,472 DEBUG Message sent topic=transfer.events.v1, key=k-21976
+2025-09-02 15:02:31,473 DEBUG Message sent topic=transfer.events.v1, key=k-39391
+2025-09-02 15:02:31,474 DEBUG Message sent topic=transfer.events.v1, key=k-29841
+2025-09-02 15:02:31,476 DEBUG Message sent topic=transfer.events.v1, key=k-28600
+2025-09-02 15:02:31,477 DEBUG Message sent topic=transfer.events.v1, key=k-94525
+2025-09-02 15:02:31,478 DEBUG Message sent topic=transfer.events.v1, key=k-82934
+2025-09-02 15:02:31,481 DEBUG Message sent topic=transfer.events.v1, key=k-5678
+2025-09-02 15:02:31,481 DEBUG Message sent topic=transfer.events.v1, key=k-86099
+2025-09-02 15:02:31,482 DEBUG Message sent topic=transfer.events.v1, key=k-86505
+2025-09-02 15:02:31,482 DEBUG Message sent topic=transfer.events.v1, key=k-38809
+2025-09-02 15:02:31,484 DEBUG Message sent topic=transfer.events.v1, key=k-11234
+2025-09-02 15:02:31,487 DEBUG Message sent topic=transfer.events.v1, key=k-39988
+2025-09-02 15:02:31,488 DEBUG Message sent topic=transfer.events.v1, key=k-13540
+2025-09-02 15:02:31,488 DEBUG Message sent topic=transfer.events.v1, key=k-53178
+2025-09-02 15:02:31,490 DEBUG Message sent topic=transfer.events.v1, key=k-27948
+2025-09-02 15:02:31,490 DEBUG Message sent topic=transfer.events.v1, key=k-83531
+2025-09-02 15:02:31,490 DEBUG Message sent topic=transfer.events.v1, key=k-54530
+2025-09-02 15:02:31,491 DEBUG Message sent topic=transfer.events.v1, key=k-25509
+2025-09-02 15:02:31,492 DEBUG Message sent topic=transfer.events.v1, key=k-22517
+2025-09-02 15:02:31,547 DEBUG Message sent topic=transfer.events.v1, key=k-57739
+2025-09-02 15:02:31,492 DEBUG Message sent topic=transfer.events.v1, key=k-79156
+2025-09-02 15:02:31,493 DEBUG Message sent topic=transfer.events.v1, key=k-12940
+2025-09-02 15:02:31,493 DEBUG Message sent topic=transfer.events.v1, key=k-94438
+2025-09-02 15:02:31,495 DEBUG Message sent topic=transfer.events.v1, key=k-84920
+2025-09-02 15:02:31,495 DEBUG Message sent topic=transfer.events.v1, key=k-15054
+2025-09-02 15:02:31,495 DEBUG Message sent topic=transfer.events.v1, key=k-95767
+2025-09-02 15:02:31,496 DEBUG Message sent topic=transfer.events.v1, key=k-2783
+2025-09-02 15:02:31,497 DEBUG Message sent topic=transfer.events.v1, key=k-50471
+2025-09-02 15:02:31,497 DEBUG Message sent topic=transfer.events.v1, key=k-52261
+2025-09-02 15:02:31,498 DEBUG Message sent topic=transfer.events.v1, key=k-76581
+2025-09-02 15:02:31,498 DEBUG Message sent topic=transfer.events.v1, key=k-35131
+2025-09-02 15:02:31,500 DEBUG Message sent topic=transfer.events.v1, key=k-37113
+2025-09-02 15:02:31,502 DEBUG Message sent topic=transfer.events.v1, key=k-27786
+2025-09-02 15:02:31,502 DEBUG Message sent topic=transfer.events.v1, key=k-48488
+2025-09-02 15:02:31,504 DEBUG Message sent topic=transfer.events.v1, key=k-30136
+2025-09-02 15:02:31,505 DEBUG Message sent topic=transfer.events.v1, key=k-44013
+2025-09-02 15:02:31,505 DEBUG Message sent topic=transfer.events.v1, key=k-30620
+2025-09-02 15:02:31,507 DEBUG Message sent topic=transfer.events.v1, key=k-94504
+2025-09-02 15:02:31,507 DEBUG Message sent topic=transfer.events.v1, key=k-63259
+2025-09-02 15:02:31,507 DEBUG Message sent topic=transfer.events.v1, key=k-13992
+2025-09-02 15:02:31,507 DEBUG Message sent topic=transfer.events.v1, key=k-55255
+2025-09-02 15:02:31,507 DEBUG Message sent topic=transfer.events.v1, key=k-23014
+2025-09-02 15:02:31,512 DEBUG Message sent topic=transfer.events.v1, key=k-97078
+2025-09-02 15:02:31,513 DEBUG Message sent topic=transfer.events.v1, key=k-87507
+2025-09-02 15:02:31,514 DEBUG Message sent topic=transfer.events.v1, key=k-47056
+2025-09-02 15:02:31,514 DEBUG Message sent topic=transfer.events.v1, key=k-68438
+2025-09-02 15:02:31,517 DEBUG Message sent topic=transfer.events.v1, key=k-14883
+2025-09-02 15:02:31,561 DEBUG Message sent topic=transfer.events.v1, key=k-41896
+2025-09-02 15:02:31,520 DEBUG Message sent topic=transfer.events.v1, key=k-44685
+2025-09-02 15:02:31,521 DEBUG Message sent topic=transfer.events.v1, key=k-24506
+2025-09-02 15:02:31,523 DEBUG Message sent topic=transfer.events.v1, key=k-70530
+2025-09-02 15:02:31,524 DEBUG Message sent topic=transfer.events.v1, key=k-22059
+2025-09-02 15:02:31,526 DEBUG Message sent topic=transfer.events.v1, key=k-20643
+2025-09-02 15:02:31,527 DEBUG Message sent topic=transfer.events.v1, key=k-35791
+2025-09-02 15:02:31,529 DEBUG Message sent topic=transfer.events.v1, key=k-22659
+2025-09-02 15:02:31,530 DEBUG Message sent topic=transfer.events.v1, key=k-52315
+2025-09-02 15:02:31,565 DEBUG Message sent topic=transfer.events.v1, key=k-25864
+2025-09-02 15:02:31,533 DEBUG Message sent topic=transfer.events.v1, key=k-85197
+2025-09-02 15:02:31,535 DEBUG Message sent topic=transfer.events.v1, key=k-73009
+2025-09-02 15:02:31,536 DEBUG Message sent topic=transfer.events.v1, key=k-85250
+2025-09-02 15:02:31,544 DEBUG Message sent topic=transfer.events.v1, key=k-50579
+2025-09-02 15:02:31,545 DEBUG Message sent topic=transfer.events.v1, key=k-97885
+2025-09-02 15:02:31,567 DEBUG Message sent topic=transfer.events.v1, key=k-75944
+2025-09-02 15:02:31,545 DEBUG Message sent topic=transfer.events.v1, key=k-8371
+2025-09-02 15:02:31,545 DEBUG Message sent topic=transfer.events.v1, key=k-49962
+2025-09-02 15:02:31,545 DEBUG Message sent topic=transfer.events.v1, key=k-72510
+2025-09-02 15:02:31,545 DEBUG Message sent topic=transfer.events.v1, key=k-68825
+2025-09-02 15:02:31,546 DEBUG Message sent topic=transfer.events.v1, key=k-25219
+2025-09-02 15:02:31,546 DEBUG Message sent topic=transfer.events.v1, key=k-19403
+2025-09-02 15:02:31,546 DEBUG Message sent topic=transfer.events.v1, key=k-2400
+2025-09-02 15:02:31,547 DEBUG Message sent topic=transfer.events.v1, key=k-74083
+2025-09-02 15:02:31,547 DEBUG Message sent topic=transfer.events.v1, key=k-19389
+2025-09-02 15:02:31,547 DEBUG Message sent topic=transfer.events.v1, key=k-23658
+2025-09-02 15:02:31,547 DEBUG Message sent topic=transfer.events.v1, key=k-63060
+2025-09-02 15:02:31,550 DEBUG Message sent topic=transfer.events.v1, key=k-65324
+2025-09-02 15:02:31,550 DEBUG Message sent topic=transfer.events.v1, key=k-25605
+2025-09-02 15:02:31,550 DEBUG Message sent topic=transfer.events.v1, key=k-67632
+2025-09-02 15:02:31,550 DEBUG Message sent topic=transfer.events.v1, key=k-91557
+2025-09-02 15:02:31,551 DEBUG Message sent topic=transfer.events.v1, key=k-37540
+2025-09-02 15:02:31,551 DEBUG Message sent topic=transfer.events.v1, key=k-87589
+2025-09-02 15:02:31,551 DEBUG Message sent topic=transfer.events.v1, key=k-28969
+2025-09-02 15:02:31,553 DEBUG Message sent topic=transfer.events.v1, key=k-97793
+2025-09-02 15:02:31,553 DEBUG Message sent topic=transfer.events.v1, key=k-94115
+2025-09-02 15:02:31,553 DEBUG Message sent topic=transfer.events.v1, key=k-72142
+2025-09-02 15:02:31,553 DEBUG Message sent topic=transfer.events.v1, key=k-53256
+2025-09-02 15:02:31,586 DEBUG Message sent topic=transfer.events.v1, key=k-12246
+2025-09-02 15:02:31,586 DEBUG Message sent topic=transfer.events.v1, key=k-65217
+2025-09-02 15:02:31,553 DEBUG Message sent topic=transfer.events.v1, key=k-30127
+2025-09-02 15:02:31,553 DEBUG Message sent topic=transfer.events.v1, key=k-39148
+2025-09-02 15:02:31,553 DEBUG Message sent topic=transfer.events.v1, key=k-33441
+2025-09-02 15:02:31,553 DEBUG Message sent topic=transfer.events.v1, key=k-46768
+2025-09-02 15:02:31,556 DEBUG Message sent topic=transfer.events.v1, key=k-44984
+2025-09-02 15:02:31,556 DEBUG Message sent topic=transfer.events.v1, key=k-51322
+2025-09-02 15:02:31,604 DEBUG Message sent topic=transfer.events.v1, key=k-63760
+2025-09-02 15:02:31,605 DEBUG Message sent topic=transfer.events.v1, key=k-26146
+2025-09-02 15:02:31,556 DEBUG Message sent topic=transfer.events.v1, key=k-56591
+2025-09-02 15:02:31,557 DEBUG Message sent topic=transfer.events.v1, key=k-12426
+2025-09-02 15:02:31,606 DEBUG Message sent topic=transfer.events.v1, key=k-51867
+2025-09-02 15:02:31,559 DEBUG Message sent topic=transfer.events.v1, key=k-37415
+2025-09-02 15:02:31,559 DEBUG Message sent topic=transfer.events.v1, key=k-80053
+2025-09-02 15:02:31,608 DEBUG Message sent topic=transfer.events.v1, key=k-66084
+2025-09-02 15:02:31,561 DEBUG Message sent topic=transfer.events.v1, key=k-23551
+2025-09-02 15:02:31,561 DEBUG Message sent topic=transfer.events.v1, key=k-91724
+2025-09-02 15:02:31,561 DEBUG Message sent topic=transfer.events.v1, key=k-49479
+2025-09-02 15:02:31,561 DEBUG Message sent topic=transfer.events.v1, key=k-49150
+2025-09-02 15:02:31,564 DEBUG Message sent topic=transfer.events.v1, key=k-4192
+2025-09-02 15:02:31,564 DEBUG Message sent topic=transfer.events.v1, key=k-3037
+2025-09-02 15:02:31,564 DEBUG Message sent topic=transfer.events.v1, key=k-98177
+2025-09-02 15:02:31,564 DEBUG Message sent topic=transfer.events.v1, key=k-5054
+2025-09-02 15:02:31,564 DEBUG Message sent topic=transfer.events.v1, key=k-3288
+2025-09-02 15:02:31,565 DEBUG Message sent topic=transfer.events.v1, key=k-1257
+2025-09-02 15:02:31,565 DEBUG Message sent topic=transfer.events.v1, key=k-23619
+2025-09-02 15:02:31,565 DEBUG Message sent topic=transfer.events.v1, key=k-24436
+2025-09-02 15:02:31,566 DEBUG Message sent topic=transfer.events.v1, key=k-8589
+2025-09-02 15:02:31,566 DEBUG Message sent topic=transfer.events.v1, key=k-76320
+2025-09-02 15:02:31,567 DEBUG Message sent topic=transfer.events.v1, key=k-31319
+2025-09-02 15:02:31,568 DEBUG Message sent topic=transfer.events.v1, key=k-74103
+2025-09-02 15:02:31,568 DEBUG Message sent topic=transfer.events.v1, key=k-33650
+2025-09-02 15:02:31,569 DEBUG Message sent topic=transfer.events.v1, key=k-25826
+2025-09-02 15:02:31,569 DEBUG Message sent topic=transfer.events.v1, key=k-39751
+2025-09-02 15:02:31,569 DEBUG Message sent topic=transfer.events.v1, key=k-45235
+2025-09-02 15:02:31,570 DEBUG Message sent topic=transfer.events.v1, key=k-25596
+2025-09-02 15:02:31,570 DEBUG Message sent topic=transfer.events.v1, key=k-45270
+2025-09-02 15:02:31,575 DEBUG Message sent topic=transfer.events.v1, key=k-61260
+2025-09-02 15:02:31,576 DEBUG Message sent topic=transfer.events.v1, key=k-53979
+2025-09-02 15:02:31,576 DEBUG Message sent topic=transfer.events.v1, key=k-49042
+2025-09-02 15:02:31,585 DEBUG Message sent topic=transfer.events.v1, key=k-80445
+2025-09-02 15:02:31,586 DEBUG Message sent topic=transfer.events.v1, key=k-32615
+2025-09-02 15:02:31,586 DEBUG Message sent topic=transfer.events.v1, key=k-79371
+2025-09-02 15:02:31,586 DEBUG Message sent topic=transfer.events.v1, key=k-81971
+2025-09-02 15:02:31,586 DEBUG Message sent topic=transfer.events.v1, key=k-17243
+2025-09-02 15:02:31,586 DEBUG Message sent topic=transfer.events.v1, key=k-25426
+2025-09-02 15:02:31,586 DEBUG Message sent topic=transfer.events.v1, key=k-72681
+2025-09-02 15:02:31,586 DEBUG Message sent topic=transfer.events.v1, key=k-53463
+2025-09-02 15:02:31,586 DEBUG Message sent topic=transfer.events.v1, key=k-82696
+2025-09-02 15:02:31,597 DEBUG Message sent topic=transfer.events.v1, key=k-6043
+2025-09-02 15:02:31,597 DEBUG Message sent topic=transfer.events.v1, key=k-8948
+2025-09-02 15:02:31,597 DEBUG Message sent topic=transfer.events.v1, key=k-13157
+2025-09-02 15:02:31,597 DEBUG Message sent topic=transfer.events.v1, key=k-81282
+2025-09-02 15:02:31,597 DEBUG Message sent topic=transfer.events.v1, key=k-53111
+2025-09-02 15:02:31,647 DEBUG Message sent topic=transfer.events.v1, key=k-65405
+2025-09-02 15:02:31,588 INFO  received a stop message
+2025-09-02 15:02:31,602 DEBUG Message sent topic=transfer.events.v1, key=k-63010
+2025-09-02 15:02:31,602 DEBUG Message sent topic=transfer.events.v1, key=k-26037
+2025-09-02 15:02:31,602 DEBUG Message sent topic=transfer.events.v1, key=k-4055
+2025-09-02 15:02:31,602 DEBUG Message sent topic=transfer.events.v1, key=k-47412
+2025-09-02 15:02:31,603 DEBUG Message sent topic=transfer.events.v1, key=k-21592
+2025-09-02 15:02:31,661 DEBUG Message sent topic=transfer.events.v1, key=k-12172
+2025-09-02 15:02:31,605 DEBUG Message sent topic=transfer.events.v1, key=k-15934
+2025-09-02 15:02:31,605 DEBUG Message sent topic=transfer.events.v1, key=k-10230
+2025-09-02 15:02:31,606 DEBUG Message sent topic=transfer.events.v1, key=k-69759
+2025-09-02 15:02:31,608 DEBUG Message sent topic=transfer.events.v1, key=k-72868
+2025-09-02 15:02:31,609 DEBUG Message sent topic=transfer.events.v1, key=k-81057
+2025-09-02 15:02:31,611 DEBUG Message sent topic=transfer.events.v1, key=k-92873
+2025-09-02 15:02:31,613 DEBUG Message sent topic=transfer.events.v1, key=k-33006
+2025-09-02 15:02:31,613 DEBUG Message sent topic=transfer.events.v1, key=k-92266
+2025-09-02 15:02:31,613 DEBUG Message sent topic=transfer.events.v1, key=k-27191
+2025-09-02 15:02:31,614 DEBUG Message sent topic=transfer.events.v1, key=k-36110
+2025-09-02 15:02:31,614 DEBUG Message sent topic=transfer.events.v1, key=k-39990
+2025-09-02 15:02:31,616 DEBUG Message sent topic=transfer.events.v1, key=k-99777
+2025-09-02 15:02:31,621 DEBUG Message sent topic=transfer.events.v1, key=k-67826
+2025-09-02 15:02:31,621 DEBUG Message sent topic=transfer.events.v1, key=k-50373
+2025-09-02 15:02:31,621 DEBUG Message sent topic=transfer.events.v1, key=k-83221
+2025-09-02 15:02:31,621 DEBUG Message sent topic=transfer.events.v1, key=k-74269
+2025-09-02 15:02:31,621 DEBUG Message sent topic=transfer.events.v1, key=k-7876
+2025-09-02 15:02:31,621 DEBUG Message sent topic=transfer.events.v1, key=k-91333
+2025-09-02 15:02:31,622 DEBUG Message sent topic=transfer.events.v1, key=k-48979
+2025-09-02 15:02:31,622 DEBUG Message sent topic=transfer.events.v1, key=k-35248
+2025-09-02 15:02:31,622 DEBUG Message sent topic=transfer.events.v1, key=k-52427
+2025-09-02 15:02:31,622 DEBUG Message sent topic=transfer.events.v1, key=k-46759
+2025-09-02 15:02:31,622 DEBUG Message sent topic=transfer.events.v1, key=k-15071
+2025-09-02 15:02:31,622 DEBUG Message sent topic=transfer.events.v1, key=k-477
+2025-09-02 15:02:31,623 DEBUG Message sent topic=transfer.events.v1, key=k-22411
+2025-09-02 15:02:31,624 DEBUG Message sent topic=transfer.events.v1, key=k-41317
+2025-09-02 15:02:31,624 DEBUG Message sent topic=transfer.events.v1, key=k-34597
+2025-09-02 15:02:31,625 DEBUG Message sent topic=transfer.events.v1, key=k-69784
+2025-09-02 15:02:31,628 DEBUG Message sent topic=transfer.events.v1, key=k-86030
+2025-09-02 15:02:31,628 DEBUG Message sent topic=transfer.events.v1, key=k-72310
+2025-09-02 15:02:31,629 DEBUG Message sent topic=transfer.events.v1, key=k-88049
+2025-09-02 15:02:31,629 DEBUG Message sent topic=transfer.events.v1, key=k-97564
+2025-09-02 15:02:31,630 DEBUG Message sent topic=transfer.events.v1, key=k-74076
+2025-09-02 15:02:31,633 DEBUG Message sent topic=transfer.events.v1, key=k-50751
+2025-09-02 15:02:31,634 DEBUG Message sent topic=transfer.events.v1, key=k-38505
+2025-09-02 15:02:31,636 DEBUG Message sent topic=transfer.events.v1, key=k-72546
+2025-09-02 15:02:31,639 DEBUG Message sent topic=transfer.events.v1, key=k-22622
+2025-09-02 15:02:31,640 DEBUG Message sent topic=transfer.events.v1, key=k-13040
+2025-09-02 15:02:31,641 DEBUG Message sent topic=transfer.events.v1, key=k-47298
+2025-09-02 15:02:31,641 DEBUG Message sent topic=transfer.events.v1, key=k-76985
+2025-09-02 15:02:31,646 DEBUG Message sent topic=transfer.events.v1, key=k-89483
+2025-09-02 15:02:31,646 DEBUG Message sent topic=transfer.events.v1, key=k-93716
+2025-09-02 15:02:31,646 DEBUG Message sent topic=transfer.events.v1, key=k-18564
+2025-09-02 15:02:31,647 DEBUG Message sent topic=transfer.events.v1, key=k-20095
+2025-09-02 15:02:31,649 DEBUG Message sent topic=transfer.events.v1, key=k-81748
+2025-09-02 15:02:31,660 DEBUG Message sent topic=transfer.events.v1, key=k-59815
+2025-09-02 15:02:31,664 DEBUG Message sent topic=transfer.events.v1, key=k-56923
+2025-09-02 15:02:31,665 DEBUG Message sent topic=transfer.events.v1, key=k-68939
+2025-09-02 15:02:31,811 DEBUG Message sent topic=transfer.events.v1, key=k-69754
+2025-09-02 15:02:31,817 DEBUG Message sent topic=transfer.events.v1, key=k-98754
+2025-09-02 15:02:31,812 DEBUG Message sent topic=transfer.events.v1, key=k-9551
+2025-09-02 15:02:31,810 DEBUG Message sent topic=transfer.events.v1, key=k-78646
+2025-09-02 15:02:31,812 DEBUG Message sent topic=transfer.events.v1, key=k-55103
+2025-09-02 15:02:31,810 DEBUG Message sent topic=transfer.events.v1, key=k-90677
+2025-09-02 15:02:31,844 DEBUG Message sent topic=transfer.events.v1, key=k-37218
+2025-09-02 15:02:32,116 INFO  shut down
+2025-09-02 15:02:32,115 INFO  shut down
+2025-09-02 15:02:32,115 INFO  shut down
+2025-09-02 15:02:32,115 INFO  shut down
+2025-09-02 15:02:32,116 INFO  shut down
+2025-09-02 15:02:32,116 INFO  shut down
+2025-09-02 15:02:32,115 INFO  shut down
+2025-09-02 15:02:32,115 INFO  shut down
+2025-09-02 15:02:32,115 INFO  shut down
+2025-09-02 15:02:32,115 INFO  shut down
+2025-09-02 15:02:32,115 INFO  shut down
+2025-09-02 15:02:32,117 INFO  shut down
+2025-09-02 15:02:32,115 INFO  shut down
+2025-09-02 15:02:32,117 INFO  shut down
+2025-09-02 15:02:32,116 INFO  shut down
+2025-09-02 15:02:32,116 INFO  shut down
+2025-09-02 15:02:32,118 INFO  shut down
+2025-09-02 15:02:32,115 INFO  shut down
+2025-09-02 15:02:32,115 INFO  shut down
+2025-09-02 15:02:32,116 INFO  shut down
+2025-09-02 15:02:32,115 INFO  shut down
+2025-09-02 15:02:32,115 INFO  shut down
+2025-09-02 15:02:32,120 INFO  shut down
+2025-09-02 15:02:32,116 INFO  shut down
+2025-09-02 15:02:32,115 INFO  shut down
+2025-09-02 15:02:32,116 INFO  shut down
+2025-09-02 15:02:32,116 INFO  shut down
+2025-09-02 15:02:32,120 INFO  shut down
+2025-09-02 15:02:32,120 INFO  shut down
+2025-09-02 15:02:32,128 INFO  finished 5217 runs
+2025-09-02 15:02:32,115 INFO  shut down
+2025-09-02 15:02:32,115 INFO  shut down
+2025-09-02 15:02:32,128 INFO  finished 5199 runs
+2025-09-02 15:02:32,129 INFO  finished 5233 runs
+2025-09-02 15:02:32,128 INFO  finished 5252 runs
+2025-09-02 15:02:32,128 INFO  finished 5220 runs
+2025-09-02 15:02:32,130 INFO  finished 5235 runs
+2025-09-02 15:02:32,128 INFO  finished 5231 runs
+2025-09-02 15:02:32,134 INFO  finished 5220 runs
+2025-09-02 15:02:32,129 INFO  finished 5260 runs
+2025-09-02 15:02:32,129 INFO  finished 5239 runs
+2025-09-02 15:02:32,134 INFO  shut down
+2025-09-02 15:02:32,134 INFO  finished 5267 runs
+2025-09-02 15:02:32,134 INFO  finished 5223 runs
+2025-09-02 15:02:32,134 INFO  finished 5300 runs
+2025-09-02 15:02:32,134 INFO  finished 5270 runs
+2025-09-02 15:02:32,134 INFO  finished 5271 runs
+2025-09-02 15:02:32,139 INFO  finished 5266 runs
+2025-09-02 15:02:32,136 INFO  shut down
+2025-09-02 15:02:32,139 INFO  finished 5266 runs
+2025-09-02 15:02:32,135 INFO  finished 5237 runs
+2025-09-02 15:02:32,137 INFO  finished 5219 runs
+2025-09-02 15:02:32,137 INFO  finished 5234 runs
+2025-09-02 15:02:32,137 INFO  shut down
+2025-09-02 15:02:32,137 INFO  shut down
+2025-09-02 15:02:32,144 INFO  finished 5233 runs
+2025-09-02 15:02:32,137 INFO  shut down
+2025-09-02 15:02:32,137 INFO  finished 5182 runs
+2025-09-02 15:02:32,137 INFO  shut down
+2025-09-02 15:02:32,146 INFO  finished 5240 runs
+2025-09-02 15:02:32,137 INFO  finished 5280 runs
+2025-09-02 15:02:32,137 INFO  finished 5271 runs
+2025-09-02 15:02:32,137 INFO  shut down
+2025-09-02 15:02:32,148 INFO  finished 5229 runs
+2025-09-02 15:02:32,137 INFO  shut down
+2025-09-02 15:02:32,136 INFO  finished 5251 runs
+2025-09-02 15:02:32,136 INFO  shut down
+2025-09-02 15:02:32,136 INFO  shut down
+2025-09-02 15:02:32,150 INFO  finished 5224 runs
+2025-09-02 15:02:32,136 INFO  shut down
+2025-09-02 15:02:32,151 INFO  finished 5223 runs
+2025-09-02 15:02:32,136 INFO  shut down
+2025-09-02 15:02:32,136 INFO  shut down
+2025-09-02 15:02:32,152 INFO  finished 5208 runs
+2025-09-02 15:02:32,136 INFO  shut down
+2025-09-02 15:02:32,153 INFO  finished 5303 runs
+2025-09-02 15:02:32,136 INFO  shut down
+2025-09-02 15:02:32,154 INFO  finished 5245 runs
+2025-09-02 15:02:32,136 INFO  shut down
+2025-09-02 15:02:32,154 INFO  finished 5209 runs
+2025-09-02 15:02:32,136 INFO  shut down
+2025-09-02 15:02:32,155 INFO  finished 5189 runs
+2025-09-02 15:02:32,136 INFO  shut down
+2025-09-02 15:02:32,156 INFO  finished 5290 runs
+2025-09-02 15:02:32,135 INFO  finished 5255 runs
+2025-09-02 15:02:32,136 INFO  shut down
+2025-09-02 15:02:32,135 INFO  finished 5201 runs
+2025-09-02 15:02:32,135 INFO  finished 5259 runs
+2025-09-02 15:02:32,135 INFO  finished 5223 runs
+2025-09-02 15:02:32,135 INFO  finished 5234 runs
+2025-09-02 15:02:32,135 INFO  finished 5228 runs
+2025-09-02 15:02:32,135 INFO  finished 5224 runs
+2025-09-02 15:02:32,143 INFO  finished 5269 runs
+2025-09-02 15:02:32,144 INFO  finished 5250 runs
+2025-09-02 15:02:32,144 INFO  finished 5237 runs
+2025-09-02 15:02:32,145 INFO  finished 5204 runs
+2025-09-02 15:02:32,149 INFO  finished 5224 runs
+2025-09-02 15:02:32,150 INFO  finished 5330 runs
+2025-09-02 15:02:32,159 INFO  finished 5203 runs
+2025-09-02 15:02:32,152 INFO  finished 5210 runs
+2025-09-02 15:02:32,376 INFO  elapsed time is 269080 ms
+2025-09-02 15:02:32,379 INFO  Final statistics for this process:
+2025-09-02 15:02:32,458 INFO  
+             Tests        Errors       Mean Test    Test Time    TPS          
+                                       Time (ms)    Standard                  
+                                                    Deviation                 
+                                                    (ms)                      
+
+Test 1       261987       0            50.63        105.63       973.64        "Kafka Producer Load Test"
+
+Totals       261987       0            50.63        105.63       973.64       
+
+  Tests resulting in error only contribute to the Errors column.          
+  Statistics for individual tests can be found in the data file, including
+  (possibly incomplete) statistics for erroneous tests. Composite tests   
+  are marked with () and not included in the totals.                      
+

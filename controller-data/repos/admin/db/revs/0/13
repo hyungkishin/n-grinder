@@ -1,0 +1,49 @@
+id: 1-13.0.r13/0
+type: file
+count: 0
+text: 9 0 4838968 5246932 9bf0422d3b4b856abe5dafe46c760a06 2675a2dc48735f75d0694ca8bd8d4d3cb3737c17 12-c/_3
+cpath: /lib/kafka-clients-3.5.1.jar
+copyroot: 0 /
+
+PLAIN
+K 23
+kafka-clients-3.5.1.jar
+V 17
+file 1-13.0.r13/0
+END
+ENDREP
+id: 0-11.0.r13/265
+type: dir
+pred: 0-11.0.r11/0
+count: 1
+text: 13 196 56 56 36584a71604470838c35df3236f028ac
+cpath: /lib
+copyroot: 0 /
+
+PLAIN
+K 14
+.gitconfig.yml
+V 17
+file 0-1.0.r1/346
+K 3
+lib
+V 18
+dir 0-11.0.r13/265
+K 15
+producer.groovy
+V 18
+file 0-2.0.r10/765
+END
+ENDREP
+id: 0.0.r13/538
+type: dir
+pred: 0.0.r12/135
+count: 13
+text: 13 401 124 124 cb6fc4908d3086b31cb5493bba19af8b
+cpath: /
+copyroot: 0 /
+
+_1.0.t12-c add-file true false /lib/kafka-clients-3.5.1.jar
+
+
+538 670

@@ -1,0 +1,43 @@
+PLAIN
+K 11
+targetHosts
+V 0
+
+K 9
+validated
+V 5
+false
+END
+ENDREP
+id: 0-2.0.r5/63
+type: file
+pred: 0-2.0.r4/63
+count: 3
+text: 3 0 1029 2645 e080717e5d2192baaf192ec5cc1f3e3a 68c34748bd36dac8ba888e00e2fa4c7f7895315e 4-4/_1
+props: 5 0 50 50 9451ec6176239ace09c05a5d0190e9e9
+cpath: /producer.groovy
+copyroot: 0 /
+
+PLAIN
+K 14
+.gitconfig.yml
+V 17
+file 0-1.0.r1/346
+K 15
+producer.groovy
+V 16
+file 0-2.0.r5/63
+END
+ENDREP
+id: 0.0.r5/410
+type: dir
+pred: 0.0.r4/412
+count: 5
+text: 5 307 90 90 a1dbc0d135e3b091ce42867ec2378598
+cpath: /
+copyroot: 0 /
+
+0-2.0.t4-4 modify-file true true /producer.groovy
+
+
+410 536

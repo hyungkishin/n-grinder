@@ -1,0 +1,79 @@
+id: 2-62.0.r62/0
+type: dir
+count: 0
+cpath: /script/admin/lib
+copyroot: 0 /
+
+PLAIN
+K 16
+http_test.groovy
+V 18
+file 2-48.0.r52/59
+K 26
+kafka_producer_test.groovy
+V 18
+file 2-53.0.r61/63
+K 3
+lib
+V 16
+dir 2-62.0.r62/0
+END
+ENDREP
+id: 1-47.0.r62/225
+type: dir
+pred: 1-47.0.r61/458
+count: 15
+text: 62 76 136 136 d81eda713a1e40f1cb36a347daa5f112
+cpath: /script/admin
+copyroot: 0 /
+
+PLAIN
+K 5
+admin
+V 18
+dir 1-47.0.r62/225
+END
+ENDREP
+id: 0-46.0.r62/425
+type: dir
+pred: 0-46.0.r61/659
+count: 16
+text: 62 374 38 38 8821be61467107df045f12b4156fdb50
+cpath: /script
+copyroot: 0 /
+
+PLAIN
+K 14
+.gitconfig.yml
+V 17
+file 0-1.0.r1/346
+K 26
+kafka_producer_load.groovy
+V 18
+file 0-36.0.r38/63
+K 15
+kafka_v2.groovy
+V 19
+file 0-39.0.r45/517
+K 3
+lib
+V 18
+dir 0-11.0.r13/265
+K 6
+script
+V 18
+dir 0-46.0.r62/425
+END
+ENDREP
+id: 0.0.r62/796
+type: dir
+pred: 0.0.r61/1030
+count: 62
+text: 62 567 216 216 e7ccddc10e580dc3eadddab84abfac92
+cpath: /
+copyroot: 0 /
+
+_2.0.t61-1p add-dir false false /script/admin/lib
+
+
+796 929

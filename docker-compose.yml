@@ -1,0 +1,41 @@
+version: "3.9"
+
+services:
+  controller:
+    image: ngrinder/controller:3.5.9-p1
+    container_name: ngrinder-controller
+    platform: linux/amd64
+    networks:
+      - default
+      - fds-net
+    ports:
+      - "8999:80"
+      - "26001:16001"
+    environment:
+      TZ: Asia/Seoul
+      JAVA_TOOL_OPTIONS: "--add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/sun.net=ALL-UNNAMED"
+    volumes:
+      - ./controller-data:/opt/ngrinder-controller
+      - ./userlib:/opt/ngrinder-controller/userlib
+
+  agent:
+    image: ngrinder/agent:3.5.9
+    container_name: ngrinder-agent
+    platform: linux/amd64
+    networks:
+      - default
+      - fds-net
+    depends_on:
+      - controller
+    environment:
+      TZ: Asia/Seoul
+      CONTROLLER_IP: ngrinder-controller   # container_name 기준
+      JAVA_TOOL_OPTIONS: "--add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/sun.net=ALL-UNNAMED"
+    volumes:
+      - ./agent-data:/opt/ngrinder-agent
+
+networks:
+  default:
+    driver: bridge
+  fds-net:
+    external: true

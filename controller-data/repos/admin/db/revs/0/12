@@ -1,0 +1,27 @@
+PLAIN
+K 14
+.gitconfig.yml
+V 17
+file 0-1.0.r1/346
+K 3
+lib
+V 16
+dir 0-11.0.r11/0
+K 15
+producer.groovy
+V 18
+file 0-2.0.r10/765
+END
+ENDREP
+id: 0.0.r12/135
+type: dir
+pred: 0.0.r11/254
+count: 12
+text: 12 0 122 122 9d61002c043f9b6c225f033112a40bff
+cpath: /
+copyroot: 0 /
+
+0-9.0.r9/4838981 delete-file false false /kafka-clients-3.5.1.jar
+
+
+135 265
